@@ -19,20 +19,23 @@ export function Navbar({ onNavigateToContact }: NavbarProps) {
   };
 
   return (
-    <header className="sticky top-0 z-40 w-full bg-white/95 backdrop-blur-sm border-b border-[#DFE6F0]">
-      <div className="max-w-7xl mx-auto px-6 lg:px-8 h-16 flex items-center justify-between gap-8">
-        {/* Zone 1: Brand mark & single-line wordmark */}
+    <header className="sticky top-0 z-40 w-full bg-white/95 backdrop-blur-md border-b border-[#D5E1F5] shadow-[0_2px_16px_rgba(0,34,176,0.06)]">
+      {/* Subtle brand color ribbon */}
+      <div className="h-1 w-full bg-gradient-to-r from-[#0022B0] via-[#0284C7] to-[#0D9488]" />
+
+      <div className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 h-[68px] md:h-[78px] flex items-center justify-between gap-6 lg:gap-8">
+        {/* Zone 1: Larger official seal & larger brand wordmark */}
         <a
           href="#home"
-          className="flex items-center gap-3 whitespace-nowrap shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0022B0] rounded-md py-1"
+          className="flex items-center gap-3 sm:gap-3.5 whitespace-nowrap shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0022B0] rounded-lg py-1"
           aria-label={COMPANY_INFO.name}
         >
           <img
             src={BRAND_LOGO_URL}
             alt="Voyager Pharmaceuticals official seal"
-            className="h-9 w-9 object-contain mix-blend-multiply shrink-0"
+            className="h-12 w-12 sm:h-14 sm:w-14 object-contain mix-blend-multiply shrink-0"
           />
-          <span className="font-[var(--font-display)] text-[17px] font-bold tracking-[-0.02em] text-[#0B1528]">
+          <span className="font-[var(--font-display)] text-[19px] sm:text-[22px] lg:text-[24px] font-extrabold tracking-[-0.025em] text-[#0022B0]">
             {COMPANY_INFO.shortName}
           </span>
         </a>
@@ -46,7 +49,7 @@ export function Navbar({ onNavigateToContact }: NavbarProps) {
             <a
               key={item.href}
               href={item.href}
-              className="text-sm font-medium text-[#334155] hover:text-[#0022B0] transition-colors whitespace-nowrap shrink-0 relative py-1 after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-[1.5px] after:w-0 after:bg-[#0022B0] hover:after:w-full after:transition-all after:duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0022B0] rounded-sm"
+              className="text-[14px] font-semibold text-[#1E293B] hover:text-[#0022B0] transition-colors whitespace-nowrap shrink-0 relative py-1 after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-[2px] after:w-0 after:bg-gradient-to-r after:from-[#0022B0] after:to-[#0284C7] hover:after:w-full after:transition-all after:duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0022B0] rounded-sm"
             >
               {item.label}
             </a>
@@ -58,7 +61,7 @@ export function Navbar({ onNavigateToContact }: NavbarProps) {
           <button
             type="button"
             onClick={handleCtaClick}
-            className="hidden sm:inline-flex items-center justify-center px-5 py-2.5 text-sm font-medium text-white bg-[#0022B0] hover:bg-[#00198A] transition-colors rounded-lg whitespace-nowrap shrink-0 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0022B0] focus-visible:ring-offset-2"
+            className="hidden sm:inline-flex items-center justify-center px-5 py-2.5 text-sm font-semibold text-white bg-gradient-to-r from-[#0022B0] to-[#0277BD] hover:from-[#00198A] hover:to-[#01609C] transition-all rounded-lg whitespace-nowrap shrink-0 shadow-[0_4px_14px_rgba(0,34,176,0.22)] cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0022B0] focus-visible:ring-offset-2"
           >
             Get in Touch
           </button>
@@ -69,9 +72,9 @@ export function Navbar({ onNavigateToContact }: NavbarProps) {
             aria-expanded={mobileMenuOpen}
             aria-controls="mobile-navigation"
             aria-label={mobileMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
-            className="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-lg text-[#0B1528] hover:bg-[#F4F7FB] transition-colors cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0022B0]"
+            className="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-lg text-[#0022B0] hover:bg-[#EEF3FF] transition-colors cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0022B0]"
           >
-            {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
+            {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </button>
         </div>
       </div>
@@ -80,15 +83,15 @@ export function Navbar({ onNavigateToContact }: NavbarProps) {
       {mobileMenuOpen && (
         <div
           id="mobile-navigation"
-          className="md:hidden bg-white border-t border-[#DFE6F0] px-6 py-4"
+          className="md:hidden bg-white border-t border-[#D5E1F5] px-6 py-4"
         >
-          <nav aria-label="Mobile navigation" className="flex flex-col divide-y divide-[#EEF2F7]">
+          <nav aria-label="Mobile navigation" className="flex flex-col divide-y divide-[#EEF3FF]">
             {NAV_ITEMS.map((item) => (
               <a
                 key={item.href}
                 href={item.href}
                 onClick={handleLinkClick}
-                className="py-3 text-[15px] font-medium text-[#0B1528] hover:text-[#0022B0] transition-colors"
+                className="py-3 text-[15px] font-semibold text-[#0B1528] hover:text-[#0022B0] transition-colors"
               >
                 {item.label}
               </a>
@@ -97,7 +100,7 @@ export function Navbar({ onNavigateToContact }: NavbarProps) {
           <button
             type="button"
             onClick={handleCtaClick}
-            className="mt-4 w-full py-3 px-4 text-sm font-medium text-white bg-[#0022B0] hover:bg-[#00198A] rounded-lg transition-colors cursor-pointer"
+            className="mt-4 w-full py-3 px-4 text-sm font-semibold text-white bg-gradient-to-r from-[#0022B0] to-[#0277BD] hover:from-[#00198A] hover:to-[#01609C] rounded-lg transition-colors cursor-pointer"
           >
             Get in Touch
           </button>

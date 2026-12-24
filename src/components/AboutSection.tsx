@@ -7,19 +7,34 @@ interface AboutSectionProps {
 }
 
 const ABOUT_POINTS = [
-  'A practical conversation built around your institution’s specific requirements.',
-  'Product details and availability updates to help your team plan supply.',
-  'A direct Kathmandu point of contact supporting hospitals and clinics across Nepal.',
+  {
+    text: 'A practical conversation built around your institution’s specific requirements.',
+    card: 'bg-[#EEF3FF] border-[#C6D6FB]',
+    num: 'text-[#0022B0]',
+  },
+  {
+    text: 'Product details and availability updates to help your team plan supply.',
+    card: 'bg-[#E9F6FC] border-[#B6DEF2]',
+    num: 'text-[#0369A1]',
+  },
+  {
+    text: 'A direct Kathmandu point of contact supporting hospitals and clinics across Nepal.',
+    card: 'bg-[#E7F7F4] border-[#B0E2DA]',
+    num: 'text-[#0F766E]',
+  },
 ];
 
 export function AboutSection({ onNavigateToContact }: AboutSectionProps) {
   return (
-    <section id="about" className="bg-[#F4F7FB] border-y border-[#DFE6F0] scroll-mt-16">
+    <section
+      id="about"
+      className="bg-gradient-to-br from-[#F2F6FF] via-white to-[#EDF9F7] border-y border-[#D8E4F4] scroll-mt-[78px]"
+    >
       <div className="max-w-7xl mx-auto px-6 lg:px-8 py-20 lg:py-24">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-stretch">
-          {/* Visual column with official seal card */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-stretch">
+          {/* Visual column with larger prominent official seal card */}
           <div className="lg:col-span-5 flex flex-col justify-between gap-6">
-            <div className="overflow-hidden rounded-2xl bg-white flex-1 min-h-[280px] sm:min-h-[340px]">
+            <div className="overflow-hidden rounded-2xl bg-white ring-1 ring-[#C6D6FB] shadow-[0_12px_36px_rgba(0,34,176,0.08)] flex-1 min-h-[280px] sm:min-h-[340px]">
               <SafeImage
                 src={IMAGES.aboutVials}
                 alt="Illustrative display of clear glass vials, amber ampoules, and IV fluid bottles on frosted shelves"
@@ -28,21 +43,23 @@ export function AboutSection({ onNavigateToContact }: AboutSectionProps) {
               />
             </div>
 
-            {/* Official company seal presentation */}
-            <div className="flex items-center gap-5 bg-white rounded-xl p-5 border border-[#DFE6F0]">
-              <img
-                src={BRAND_LOGO_URL}
-                alt="Voyager Pharmaceuticals Pvt. Ltd. official company seal"
-                className="w-16 h-16 sm:w-20 sm:h-20 object-contain shrink-0 mix-blend-multiply"
-              />
+            {/* Larger official company seal showcase */}
+            <div className="rounded-2xl bg-gradient-to-r from-[#0022B0] to-[#0277BD] p-5 sm:p-6 text-white shadow-[0_12px_30px_rgba(0,34,176,0.18)] flex items-center gap-5">
+              <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-full bg-white p-2.5 shrink-0 shadow-md flex items-center justify-center">
+                <img
+                  src={BRAND_LOGO_URL}
+                  alt="Voyager Pharmaceuticals Pvt. Ltd. official company seal"
+                  className="w-full h-full object-contain"
+                />
+              </div>
               <div className="min-w-0">
-                <p className="font-[var(--font-display)] text-[15px] font-bold text-[#0B1528] leading-snug">
+                <p className="font-[var(--font-display)] text-[18px] sm:text-[20px] font-extrabold text-white leading-snug tracking-[-0.015em]">
                   {COMPANY_INFO.name}
                 </p>
-                <p className="text-sm text-[#5B6B82] mt-0.5">
+                <p className="text-sm text-[#D7ECFF] mt-1">
                   {COMPANY_INFO.location}
                 </p>
-                <p className="font-[var(--font-mono)] tabular-nums text-xs text-[#0022B0] mt-1.5">
+                <p className="font-[var(--font-mono)] tabular-nums text-xs text-[#99F6E4] mt-2 font-medium">
                   {COMPANY_INFO.hours}
                 </p>
               </div>
@@ -51,11 +68,11 @@ export function AboutSection({ onNavigateToContact }: AboutSectionProps) {
 
           {/* Editorial prose column */}
           <div className="lg:col-span-7 flex flex-col justify-center">
-            <p className="text-[13px] font-semibold text-[#0022B0] tracking-normal mb-3">
+            <p className="text-[14px] font-bold text-[#0284C7] tracking-normal mb-3">
               About Voyager Pharmaceuticals
             </p>
 
-            <h2 className="font-[var(--font-display)] text-[clamp(1.75rem,3vw,2.5rem)] font-bold leading-[1.15] tracking-[-0.025em] text-[#0B1528] max-w-2xl">
+            <h2 className="font-[var(--font-display)] text-[clamp(1.8rem,3.2vw,2.6rem)] font-extrabold leading-[1.15] tracking-[-0.025em] text-[#0B1528] max-w-2xl">
               Helping healthcare teams source specialty medicines.
             </h2>
 
@@ -83,16 +100,18 @@ export function AboutSection({ onNavigateToContact }: AboutSectionProps) {
               </p>
             </div>
 
-            <div className="mt-8 border-t border-[#D6DFEC] divide-y divide-[#D6DFEC]">
+            <div className="mt-8 grid grid-cols-1 gap-3">
               {ABOUT_POINTS.map((point, index) => (
                 <div
-                  key={point}
-                  className="py-3.5 flex items-baseline gap-4 text-[15px] text-[#0B1528]"
+                  key={point.text}
+                  className={`rounded-xl border px-5 py-3.5 flex items-baseline gap-4 text-[15px] font-medium text-[#0B1528] ${point.card}`}
                 >
-                  <span className="font-[var(--font-mono)] tabular-nums text-xs text-[#0022B0] shrink-0">
+                  <span
+                    className={`font-[var(--font-mono)] tabular-nums text-xs font-bold shrink-0 ${point.num}`}
+                  >
                     0{index + 1}
                   </span>
-                  <span>{point}</span>
+                  <span>{point.text}</span>
                 </div>
               ))}
             </div>
@@ -101,7 +120,7 @@ export function AboutSection({ onNavigateToContact }: AboutSectionProps) {
               <button
                 type="button"
                 onClick={() => onNavigateToContact('General Institutional Inquiry')}
-                className="inline-flex items-center gap-2 text-[15px] font-semibold text-[#0022B0] hover:text-[#00198A] transition-colors cursor-pointer group focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0022B0] rounded-sm"
+                className="inline-flex items-center gap-2 px-6 py-3 text-[15px] font-semibold text-white bg-gradient-to-r from-[#0022B0] to-[#0D9488] hover:from-[#00198A] hover:to-[#0F766E] rounded-lg transition-all shadow-[0_6px_20px_rgba(0,34,176,0.18)] cursor-pointer group focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0022B0] focus-visible:ring-offset-2"
               >
                 Tell us what you need
                 <ArrowRight className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-1" />
