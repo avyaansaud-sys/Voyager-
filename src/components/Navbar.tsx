@@ -23,19 +23,19 @@ export function Navbar({ onNavigateToContact }: NavbarProps) {
       {/* Subtle brand color ribbon */}
       <div className="h-1 w-full bg-gradient-to-r from-[#0022B0] via-[#0284C7] to-[#0D9488]" />
 
-      <div className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 h-[68px] md:h-[78px] flex items-center justify-between gap-6 lg:gap-8">
+      <div className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 h-[76px] md:h-[90px] flex items-center justify-between gap-6 lg:gap-8">
         {/* Zone 1: Larger official seal & larger brand wordmark */}
         <a
           href="#home"
-          className="flex items-center gap-3 sm:gap-3.5 whitespace-nowrap shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0022B0] rounded-lg py-1"
+          className="flex items-center gap-3 sm:gap-4 whitespace-nowrap shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0022B0] rounded-lg py-1"
           aria-label={COMPANY_INFO.name}
         >
           <img
             src={BRAND_LOGO_URL}
             alt="Voyager Pharmaceuticals official seal"
-            className="h-12 w-12 sm:h-14 sm:w-14 object-contain mix-blend-multiply shrink-0"
+            className="h-14 w-14 sm:h-[68px] sm:w-[68px] md:h-[74px] md:w-[74px] object-contain mix-blend-multiply shrink-0"
           />
-          <span className="font-[var(--font-display)] text-[19px] sm:text-[22px] lg:text-[24px] font-extrabold tracking-[-0.025em] text-[#0022B0]">
+          <span className="font-[var(--font-display)] text-[19px] sm:text-[22px] lg:text-[25px] font-extrabold tracking-[-0.025em] text-[#0022B0]">
             {COMPANY_INFO.shortName}
           </span>
         </a>

@@ -1,5 +1,5 @@
 import { ArrowRight } from 'lucide-react';
-import { BRAND_LOGO_URL, COMPANY_INFO, IMAGES } from '../data/siteData';
+import { IMAGES } from '../data/siteData';
 import { SafeImage } from './SafeImage';
 
 interface InstitutionalSectionProps {
@@ -17,22 +17,10 @@ export function InstitutionalSection({ onInquire }: InstitutionalSectionProps) {
       <div className="relative max-w-7xl mx-auto px-6 lg:px-8 py-20 lg:py-24">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-stretch">
           <div className="lg:col-span-6 flex flex-col justify-center">
-            <div className="flex items-center gap-4 mb-7">
-              <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-white p-2 shrink-0 shadow-[0_8px_24px_rgba(7,22,77,0.35)] flex items-center justify-center">
-                <img
-                  src={BRAND_LOGO_URL}
-                  alt="Voyager Pharmaceuticals seal"
-                  className="w-full h-full object-contain"
-                />
-              </div>
-              <div>
-                <p className="font-[var(--font-display)] text-[18px] sm:text-[20px] font-bold text-white">
-                  {COMPANY_INFO.shortName}
-                </p>
-                <p className="text-[13px] font-medium text-[#BAE6FD]">
-                  Institutional Medical Supply
-                </p>
-              </div>
+            <div className="mb-6">
+              <p className="font-[var(--font-display)] text-[15px] font-bold text-[#BAE6FD]">
+                Institutional Medical Supply
+              </p>
             </div>
 
             <h2 className="font-[var(--font-display)] text-[clamp(1.9rem,3.3vw,2.75rem)] font-extrabold leading-[1.12] tracking-[-0.025em] text-white max-w-xl">
@@ -40,11 +28,10 @@ export function InstitutionalSection({ onInquire }: InstitutionalSectionProps) {
             </h2>
 
             <p className="mt-5 text-[16px] leading-[1.7] text-[#E6F2FF] max-w-[54ch]">
-              From our base in Chhetrapati, Kathmandu, we support hospitals,
-              clinics, and healthcare institutions across Nepal with specialty
-              medicines and consolidated institutional supply inquiries. Share
-              your list of requirements so our team can discuss availability and
-              supply arrangements clearly.
+              We support hospitals, clinics, and healthcare institutions across
+              Nepal with specialty medicines and consolidated institutional
+              supply inquiries. Share your list of requirements so our team can
+              discuss availability and supply arrangements clearly.
             </p>
 
             <div className="mt-8">
@@ -62,8 +49,6 @@ export function InstitutionalSection({ onInquire }: InstitutionalSectionProps) {
               <span>Hospitals &amp; clinics</span>
               <span aria-hidden="true">·</span>
               <span>Healthcare institutions across Nepal</span>
-              <span aria-hidden="true">·</span>
-              <span>{COMPANY_INFO.location}</span>
             </div>
           </div>
 

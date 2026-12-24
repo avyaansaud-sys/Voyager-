@@ -24,7 +24,7 @@ export const COMPANY_INFO = {
   location: 'Chhetrapati, Kathmandu, Nepal',
   mapsHref:
     'https://www.google.com.np/maps/place/Voyager+Pharmaceuticals+Pvt.Ltd./@27.710514,85.304546,17z/data=!4m6!3m5!1s0x39eb196253fff0ff:0x8e49cfa5b18c34a4!8m2!3d27.7105093!4d85.3071209!16s%2Fg%2F11ss3f3jw2?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D',
-  hours: '7:00 AM – 10:00 PM',
+  hours: '7:00 AM – 9:00 PM',
   year: 2026,
 } as const;
 
@@ -60,8 +60,8 @@ export const COMMITMENT_PILLARS: CommitmentPillar[] = [
     description: 'Built for hospitals, clinics, and healthcare institutions across Nepal.',
   },
   {
-    title: 'Kathmandu Contact',
-    description: `${COMPANY_INFO.hours} · ${COMPANY_INFO.phoneDisplay}`,
+    title: 'Direct Contact',
+    description: `${COMPANY_INFO.phoneDisplay} · ${COMPANY_INFO.email}`,
   },
 ];
 
@@ -197,7 +197,7 @@ export const SERVICE_ITEMS: ServiceItem[] = [
     setting: 'Hospitals & Clinics Across Nepal',
     group: 'institutional',
     description:
-      'Consolidated procurement conversations from our Chhetrapati, Kathmandu base to organize recurring and specialty institutional orders.',
+      'Consolidated procurement conversations to organize recurring and specialty institutional orders.',
     inquiryTopic: 'Institutional Medicine Supply',
     featured: true,
   },

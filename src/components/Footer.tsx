@@ -9,8 +9,8 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-12 gap-10 lg:gap-12">
           {/* Brand column with larger seal inside crisp white medallion */}
           <div className="md:col-span-5">
-            <div className="flex items-center gap-4">
-              <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-white p-2 shrink-0 shadow-lg flex items-center justify-center">
+            <div className="flex items-center gap-4 sm:gap-5">
+              <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-full bg-white p-2.5 shrink-0 shadow-lg flex items-center justify-center">
                 <img
                   src={BRAND_LOGO_URL}
                   alt="Voyager Pharmaceuticals Pvt. Ltd. official company seal"
@@ -18,11 +18,8 @@ export function Footer() {
                 />
               </div>
               <div>
-                <p className="font-[var(--font-display)] text-[19px] sm:text-[21px] font-extrabold text-white leading-tight">
+                <p className="font-[var(--font-display)] text-[19px] sm:text-[22px] font-extrabold text-white leading-tight">
                   {COMPANY_INFO.name}
-                </p>
-                <p className="text-sm text-[#BAE6FD] mt-0.5">
-                  {COMPANY_INFO.location}
                 </p>
               </div>
             </div>
@@ -87,9 +84,6 @@ export function Footer() {
                 >
                   {COMPANY_INFO.location}
                 </a>
-              </li>
-              <li className="font-[var(--font-mono)] tabular-nums text-[#BAE6FD]">
-                {COMPANY_INFO.hours}
               </li>
             </ul>
           </div>

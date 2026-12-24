@@ -1,5 +1,5 @@
 import { ArrowRight } from 'lucide-react';
-import { BRAND_LOGO_URL, COMPANY_INFO, IMAGES } from '../data/siteData';
+import { COMPANY_INFO, IMAGES } from '../data/siteData';
 import { SafeImage } from './SafeImage';
 
 interface AboutSectionProps {
@@ -18,7 +18,7 @@ const ABOUT_POINTS = [
     num: 'text-[#0369A1]',
   },
   {
-    text: 'A direct Kathmandu point of contact supporting hospitals and clinics across Nepal.',
+    text: 'A direct point of contact supporting hospitals and clinics across Nepal.',
     card: 'bg-[#E7F7F4] border-[#B0E2DA]',
     num: 'text-[#0F766E]',
   },
@@ -43,26 +43,14 @@ export function AboutSection({ onNavigateToContact }: AboutSectionProps) {
               />
             </div>
 
-            {/* Larger official company seal showcase */}
-            <div className="rounded-2xl bg-gradient-to-r from-[#0022B0] to-[#0277BD] p-5 sm:p-6 text-white shadow-[0_12px_30px_rgba(0,34,176,0.18)] flex items-center gap-5">
-              <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-full bg-white p-2.5 shrink-0 shadow-md flex items-center justify-center">
-                <img
-                  src={BRAND_LOGO_URL}
-                  alt="Voyager Pharmaceuticals Pvt. Ltd. official company seal"
-                  className="w-full h-full object-contain"
-                />
-              </div>
-              <div className="min-w-0">
-                <p className="font-[var(--font-display)] text-[18px] sm:text-[20px] font-extrabold text-white leading-snug tracking-[-0.015em]">
-                  {COMPANY_INFO.name}
-                </p>
-                <p className="text-sm text-[#D7ECFF] mt-1">
-                  {COMPANY_INFO.location}
-                </p>
-                <p className="font-[var(--font-mono)] tabular-nums text-xs text-[#99F6E4] mt-2 font-medium">
-                  {COMPANY_INFO.hours}
-                </p>
-              </div>
+            {/* Company contact summary card (logo kept only in header and footer) */}
+            <div className="rounded-2xl bg-gradient-to-r from-[#0022B0] to-[#0277BD] p-6 text-white shadow-[0_12px_30px_rgba(0,34,176,0.18)]">
+              <p className="font-[var(--font-display)] text-[19px] sm:text-[21px] font-extrabold text-white leading-snug tracking-[-0.015em]">
+                {COMPANY_INFO.name}
+              </p>
+              <p className="text-sm text-[#D7ECFF] mt-1">
+                {COMPANY_INFO.tagline}
+              </p>
             </div>
           </div>
 
@@ -80,7 +68,7 @@ export function AboutSection({ onNavigateToContact }: AboutSectionProps) {
               <p>
                 At Voyager Pharmaceuticals Pvt. Ltd., our focus is simple: make
                 medicine supply easier to discuss and plan. As a medicine
-                supplier in Chhetrapati, Kathmandu, Nepal, we help healthcare
+                supplier in Nepal, we help healthcare
                 teams review pharmaceutical products and get clear answers to
                 their supply questions.
               </p>

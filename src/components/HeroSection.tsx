@@ -1,6 +1,5 @@
 import { ArrowRight } from 'lucide-react';
 import {
-  BRAND_LOGO_URL,
   COMMITMENT_PILLARS,
   COMPANY_INFO,
   IMAGES,
@@ -56,23 +55,11 @@ export function HeroSection({ onNavigateToContact }: HeroSectionProps) {
         <div className="relative max-w-7xl mx-auto px-6 lg:px-8 pt-12 lg:pt-16 pb-14 lg:pb-20">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
             <div className="lg:col-span-6 flex flex-col justify-center py-2 lg:py-4">
-              {/* Prominent seal & larger brand lockup in hero banner */}
-              <div className="flex items-center gap-4 mb-6">
-                <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-white p-2 shadow-[0_8px_28px_rgba(7,22,77,0.35)] shrink-0 flex items-center justify-center">
-                  <img
-                    src={BRAND_LOGO_URL}
-                    alt="Voyager Pharmaceuticals Pvt. Ltd. official seal"
-                    className="w-full h-full object-contain"
-                  />
-                </div>
-                <div>
-                  <p className="font-[var(--font-display)] text-[19px] sm:text-[23px] font-extrabold text-white tracking-[-0.02em] leading-tight">
-                    {COMPANY_INFO.name}
-                  </p>
-                  <p className="text-[13px] sm:text-sm text-[#CBE7FF] mt-0.5">
-                    {COMPANY_INFO.location}
-                  </p>
-                </div>
+              {/* Clean brand text lockup (logo kept only in header and footer) */}
+              <div className="mb-6">
+                <p className="font-[var(--font-display)] text-[19px] sm:text-[22px] font-extrabold text-white tracking-[-0.02em] leading-tight">
+                  {COMPANY_INFO.name}
+                </p>
               </div>
 
               <h1 className="font-[var(--font-display)] text-[clamp(2.3rem,4.2vw,3.65rem)] font-extrabold leading-[1.08] tracking-[-0.03em] text-white max-w-xl">
@@ -82,8 +69,8 @@ export function HeroSection({ onNavigateToContact }: HeroSectionProps) {
               <p className="mt-5 text-[16px] lg:text-[17px] leading-[1.68] text-[#E6F0FF] max-w-[54ch]">
                 Supplying specialty medicines—critical care, anesthesia, higher
                 antibiotics, IV fluids, respiratory, anticancer, and LMW
-                Heparin—to hospitals, clinics, and healthcare institutions from
-                Chhetrapati, Kathmandu.
+                Heparin—to hospitals, clinics, and healthcare institutions
+                across Nepal.
               </p>
 
               <div className="mt-8 flex flex-wrap items-center gap-4 sm:gap-5">
@@ -124,7 +111,7 @@ export function HeroSection({ onNavigateToContact }: HeroSectionProps) {
                   src={IMAGES.heroClinical}
                   alt="Modern institutional hospital pharmacy interior with neatly arranged glass vials and IV fluid bags"
                   loading="eager"
-                  fallbackTitle="Institutional Medical Supply — Kathmandu"
+                  fallbackTitle="Institutional Medical Supply"
                   className="w-full h-full object-cover"
                 />
                 <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#07164D]/35 via-transparent to-transparent" />

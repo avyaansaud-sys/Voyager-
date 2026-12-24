@@ -70,7 +70,7 @@ export function ServicesSection({ onInquire }: ServicesSectionProps) {
             <p className="mt-4 text-[16px] leading-[1.65] text-[#334155]">
               Explore specialty medicines and institutional hospital supply in
               Nepal. Select any category to start a direct availability inquiry
-              with our Kathmandu team.
+              with our team.
             </p>
           </div>
 
