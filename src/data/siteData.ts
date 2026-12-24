@@ -18,12 +18,12 @@ export const COMPANY_INFO = {
   phoneHref: 'tel:+9779765009991',
   whatsappNumber: '9779765009991',
   viberHref: 'viber://chat?number=%2B9779765009991',
-  facebookHref: 'https://www.facebook.com/search/top?q=Voyager%20Pharmaceuticals%20Kathmandu',
+  facebookHref: 'https://www.facebook.com/voyager.pharmaceuticals',
   email: 'pharmavoyager2020@gmail.com',
   emailHref: 'mailto:pharmavoyager2020@gmail.com',
   location: 'Chhetrapati, Kathmandu, Nepal',
   mapsHref:
-    'https://www.google.com/maps/search/?api=1&query=Chhetrapati,+Kathmandu,+Nepal',
+    'https://www.google.com.np/maps/place/Voyager+Pharmaceuticals+Pvt.Ltd./@27.710514,85.304546,17z/data=!4m6!3m5!1s0x39eb196253fff0ff:0x8e49cfa5b18c34a4!8m2!3d27.7105093!4d85.3071209!16s%2Fg%2F11ss3f3jw2?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D',
   hours: '7:00 AM – 10:00 PM',
   year: 2026,
 } as const;
