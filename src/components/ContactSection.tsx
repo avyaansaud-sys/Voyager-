@@ -16,6 +16,7 @@ import {
   COMPANY_INFO,
   INQUIRY_TOPICS,
 } from '../data/siteData';
+import { NepalLineMap } from './NepalLineMap';
 
 type ChannelMode = 'whatsapp' | 'email';
 
@@ -105,9 +106,13 @@ export function ContactSection({
   return (
     <section
       id="contact"
-      className="bg-gradient-to-br from-[#EDF3FF] via-[#F2F9FD] to-[#E8F7F4] border-t border-[#D5E1F5] scroll-mt-[78px]"
+      className="relative overflow-hidden bg-gradient-to-br from-[#EDF3FF] via-[#F2F9FD] to-[#E8F7F4] border-t border-[#D5E1F5] scroll-mt-[78px]"
     >
-      <div className="max-w-7xl mx-auto px-6 lg:px-8 py-20 lg:py-24">
+      <NepalLineMap
+        variant="light"
+        className="absolute inset-0 flex items-center justify-center p-6 lg:p-12"
+      />
+      <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 py-20 lg:py-24">
         <div className="max-w-2xl mb-14">
           <p className="text-[14px] font-bold text-[#0022B0] mb-3">
             Let&apos;s Connect

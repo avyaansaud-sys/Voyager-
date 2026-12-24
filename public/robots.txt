@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://voyagerpharmaceuticals.com.np/sitemap.xml

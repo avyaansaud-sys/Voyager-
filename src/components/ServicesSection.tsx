@@ -5,6 +5,7 @@ import {
   SERVICE_ITEMS,
   type ServiceFilter,
 } from '../data/siteData';
+import { NepalLineMap } from './NepalLineMap';
 
 interface ServicesSectionProps {
   onInquire: (topic: string) => void;
@@ -56,9 +57,13 @@ export function ServicesSection({ onInquire }: ServicesSectionProps) {
   return (
     <section
       id="services"
-      className="bg-gradient-to-br from-[#F4F7FF] via-[#F7FBFF] to-[#EEF9F7] border-t border-[#D8E4F4] scroll-mt-[78px]"
+      className="relative overflow-hidden bg-gradient-to-br from-[#F4F7FF] via-[#F7FBFF] to-[#EEF9F7] border-t border-[#D8E4F4] scroll-mt-[78px]"
     >
-      <div className="max-w-7xl mx-auto px-6 lg:px-8 py-20 lg:py-24">
+      <NepalLineMap
+        variant="light"
+        className="absolute inset-0 flex items-center justify-center p-6 lg:p-14"
+      />
+      <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 py-20 lg:py-24">
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8 mb-12">
           <div className="max-w-2xl">
             <p className="text-[14px] font-bold text-[#0D9488] mb-3">

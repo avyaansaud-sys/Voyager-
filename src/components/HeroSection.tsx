@@ -5,6 +5,7 @@ import {
   IMAGES,
 } from '../data/siteData';
 import { SafeImage } from './SafeImage';
+import { NepalLineMap } from './NepalLineMap';
 
 interface HeroSectionProps {
   onNavigateToContact: (topic?: string) => void;
@@ -51,8 +52,12 @@ export function HeroSection({ onNavigateToContact }: HeroSectionProps) {
           aria-hidden="true"
           className="pointer-events-none absolute -bottom-32 -left-20 h-96 w-96 rounded-full bg-[#38BDF8]/20 blur-3xl"
         />
+        <NepalLineMap
+          variant="dark"
+          className="absolute inset-0 flex items-center justify-center p-4 lg:p-8"
+        />
 
-        <div className="relative max-w-7xl mx-auto px-6 lg:px-8 pt-12 lg:pt-16 pb-14 lg:pb-20">
+        <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 pt-12 lg:pt-16 pb-14 lg:pb-20">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
             <div className="lg:col-span-6 flex flex-col justify-center py-2 lg:py-4">
               {/* Clean brand text lockup (logo kept only in header and footer) */}

@@ -1,6 +1,7 @@
 import { ArrowRight } from 'lucide-react';
 import { COMPANY_INFO, IMAGES } from '../data/siteData';
 import { SafeImage } from './SafeImage';
+import { NepalLineMap } from './NepalLineMap';
 
 interface AboutSectionProps {
   onNavigateToContact: (topic?: string) => void;
@@ -28,9 +29,13 @@ export function AboutSection({ onNavigateToContact }: AboutSectionProps) {
   return (
     <section
       id="about"
-      className="bg-gradient-to-br from-[#F2F6FF] via-white to-[#EDF9F7] border-y border-[#D8E4F4] scroll-mt-[78px]"
+      className="relative overflow-hidden bg-gradient-to-br from-[#F2F6FF] via-white to-[#EDF9F7] border-y border-[#D8E4F4] scroll-mt-[78px]"
     >
-      <div className="max-w-7xl mx-auto px-6 lg:px-8 py-20 lg:py-24">
+      <NepalLineMap
+        variant="light"
+        className="absolute inset-0 flex items-center justify-center p-6 lg:p-12"
+      />
+      <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 py-20 lg:py-24">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-stretch">
           {/* Visual column with larger prominent official seal card */}
           <div className="lg:col-span-5 flex flex-col justify-between gap-6">
