@@ -101,10 +101,13 @@ export function ProductsSection({ onInquire }: ProductsSectionProps) {
           })}
         </div>
 
-        <p className="mt-8 text-[13px] leading-relaxed text-[#5B6B82] max-w-3xl">
+        <p className="mt-8 text-[15px] leading-relaxed text-[#334155] max-w-3xl">
           Note: Product categories are illustrative. Specific availability,
           supply, and delivery are subject to confirmation and applicable
-          regulations. No products are sold directly through this website.
+          regulations.{' '}
+          <span className="font-semibold text-[#0B1528]">
+            No products are sold directly through this website.
+          </span>
         </p>
       </div>
     </section>

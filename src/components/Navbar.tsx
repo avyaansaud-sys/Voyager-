@@ -49,7 +49,7 @@ export function Navbar({ onNavigateToContact }: NavbarProps) {
             <a
               key={item.href}
               href={item.href}
-              className="text-[14px] font-semibold text-[#1E293B] hover:text-[#0022B0] transition-colors whitespace-nowrap shrink-0 relative py-1 after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-[2px] after:w-0 after:bg-gradient-to-r after:from-[#0022B0] after:to-[#0284C7] hover:after:w-full after:transition-all after:duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0022B0] rounded-sm"
+              className="text-[16px] lg:text-[17px] font-semibold text-[#1E293B] hover:text-[#0022B0] transition-colors whitespace-nowrap shrink-0 relative py-1 after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-[2px] after:w-0 after:bg-gradient-to-r after:from-[#0022B0] after:to-[#0284C7] hover:after:w-full after:transition-all after:duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0022B0] rounded-sm"
             >
               {item.label}
             </a>
@@ -91,7 +91,7 @@ export function Navbar({ onNavigateToContact }: NavbarProps) {
                 key={item.href}
                 href={item.href}
                 onClick={handleLinkClick}
-                className="py-3 text-[15px] font-semibold text-[#0B1528] hover:text-[#0022B0] transition-colors"
+                className="py-3 text-[17px] font-semibold text-[#0B1528] hover:text-[#0022B0] transition-colors"
               >
                 {item.label}
               </a>

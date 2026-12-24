@@ -34,10 +34,10 @@ export function Footer() {
 
           {/* Quick Links */}
           <div className="md:col-span-3">
-            <h3 className="text-[13px] font-bold text-[#99F6E4] mb-4">
+            <h3 className="text-[14px] font-bold text-[#99F6E4] mb-4">
               Quick Links
             </h3>
-            <ul className="space-y-2.5 text-sm text-[#DCEBFF]">
+            <ul className="space-y-2.5 text-[16px] font-medium text-[#DCEBFF]">
               <li>
                 <a href="#home" className="hover:text-white transition-colors">
                   Home
@@ -95,11 +95,13 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 pt-6 border-t border-white/15 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs text-[#CBD5E1]">
+        <div className="mt-12 pt-6 border-t border-white/15 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-sm text-[#CBD5E1]">
           <p>
             &copy; {COMPANY_INFO.year} {COMPANY_INFO.name} All rights reserved.
           </p>
-          <p>No products are sold directly through this website.</p>
+          <p className="text-[15px] font-medium text-[#E6F2FF]">
+            No products are sold directly through this website.
+          </p>
         </div>
       </div>
     </footer>
