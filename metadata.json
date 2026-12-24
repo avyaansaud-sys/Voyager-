@@ -1,0 +1,6 @@
+{
+  "name": "Voyager Pharmaceuticals Pvt. Ltd.",
+  "description": "Specialty medicines and institutional medical supply for hospitals, clinics, and healthcare institutions across Nepal, based in Chhetrapati, Kathmandu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
