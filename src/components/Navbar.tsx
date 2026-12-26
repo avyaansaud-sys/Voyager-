@@ -33,13 +33,13 @@ export function Navbar({ onNavigateToContact }: NavbarProps) {
           <img
             src={BRAND_LOGO_URL}
             alt="Voyager Pharmaceuticals Pvt. Ltd. official seal"
-            className="h-[92px] w-[92px] sm:h-[112px] sm:w-[112px] md:h-[132px] md:w-[132px] object-contain mix-blend-multiply shrink-0"
+            className="h-[92px] w-[92px] sm:h-[112px] sm:w-[112px] md:h-[132px] md:w-[132px] object-contain mix-blend-multiply shrink-0 contrast-[1.35] saturate-[1.4] brightness-[0.94] drop-shadow-[0_0_0.6px_rgba(0,34,176,0.75)]"
           />
-          <span className="font-[var(--font-display)] font-extrabold uppercase tracking-[0.02em] leading-[1.06] text-[#0022B0]">
-            <span className="block text-[24px] sm:text-[30px] lg:text-[34px] xl:text-[42px]">
+          <span className="font-[var(--font-display)] font-black uppercase tracking-[0.025em] leading-[1.06] text-[#001D99]">
+            <span className="block text-[24px] sm:text-[30px] lg:text-[34px] xl:text-[42px] [-webkit-text-stroke:0.8px_#001D99]">
               Voyager
             </span>
-            <span className="block text-[12px] sm:text-[15px] lg:text-[16px] xl:text-[20px] mt-0.5 whitespace-nowrap">
+            <span className="block text-[12px] sm:text-[15px] lg:text-[16px] xl:text-[20px] mt-0.5 whitespace-nowrap [-webkit-text-stroke:0.45px_#001D99]">
               Pharmaceuticals Pvt. Ltd.
             </span>
           </span>

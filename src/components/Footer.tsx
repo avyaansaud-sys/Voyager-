@@ -10,19 +10,19 @@ export function Footer() {
           {/* Brand column with larger seal inside crisp white medallion */}
           <div className="md:col-span-6">
             <div className="flex flex-col sm:flex-row md:flex-col xl:flex-row items-start sm:items-center md:items-start xl:items-center gap-5 sm:gap-6">
-              <div className="w-40 h-40 sm:w-44 sm:h-44 xl:w-56 xl:h-56 rounded-full bg-white p-2 shrink-0 shadow-lg flex items-center justify-center">
+              <div className="w-40 h-40 sm:w-44 sm:h-44 xl:w-56 xl:h-56 rounded-full bg-white p-2 shrink-0 ring-4 ring-[#60A5FA]/35 shadow-[0_12px_36px_rgba(0,0,0,0.45)] flex items-center justify-center">
                 <img
                   src={BRAND_LOGO_URL}
                   alt="Voyager Pharmaceuticals Pvt. Ltd. official company seal"
-                  className="w-full h-full object-contain"
+                  className="w-full h-full object-contain contrast-[1.35] saturate-[1.4] brightness-[0.94] drop-shadow-[0_0_0.7px_rgba(0,34,176,0.75)]"
                 />
               </div>
               <div className="min-w-0">
-                <p className="font-[var(--font-display)] font-extrabold uppercase tracking-[0.02em] text-white leading-[1.08]">
-                  <span className="block text-[32px] sm:text-[38px] lg:text-[42px]">
+                <p className="font-[var(--font-display)] font-black uppercase tracking-[0.025em] text-white leading-[1.08]">
+                  <span className="block text-[32px] sm:text-[38px] lg:text-[42px] [-webkit-text-stroke:0.8px_#FFFFFF]">
                     Voyager
                   </span>
-                  <span className="block text-[19px] sm:text-[22px] lg:text-[25px] mt-1 sm:whitespace-nowrap">
+                  <span className="block text-[19px] sm:text-[22px] lg:text-[25px] mt-1 sm:whitespace-nowrap [-webkit-text-stroke:0.45px_#FFFFFF]">
                     Pharmaceuticals Pvt. Ltd.
                   </span>
                 </p>
