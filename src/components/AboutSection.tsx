@@ -29,7 +29,7 @@ export function AboutSection({ onNavigateToContact }: AboutSectionProps) {
   return (
     <section
       id="about"
-      className="relative overflow-hidden bg-gradient-to-br from-[#F2F6FF] via-white to-[#EDF9F7] border-y border-[#D8E4F4] scroll-mt-[78px]"
+      className="relative overflow-hidden bg-gradient-to-br from-[#F2F6FF] via-white to-[#EDF9F7] border-y border-[#D8E4F4] scroll-mt-[120px] sm:scroll-mt-[140px] md:scroll-mt-[160px]"
     >
       <NepalLineMap
         variant="light"
@@ -42,8 +42,8 @@ export function AboutSection({ onNavigateToContact }: AboutSectionProps) {
             <div className="overflow-hidden rounded-2xl bg-white ring-1 ring-[#C6D6FB] shadow-[0_12px_36px_rgba(0,34,176,0.08)] flex-1 min-h-[280px] sm:min-h-[340px]">
               <SafeImage
                 src={IMAGES.aboutVials}
-                alt="Illustrative display of clear glass vials, amber ampoules, and IV fluid bottles on frosted shelves"
-                fallbackTitle="Pharmaceutical Vials & Supplies"
+                alt="Organized pharmacy shelving stocked with Enoxaparin Sodium LMW Heparin pre-filled syringes and specialty injectable medicines"
+                fallbackTitle="Specialty Injectable Medicines"
                 className="w-full h-full object-cover"
               />
             </div>

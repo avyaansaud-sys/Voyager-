@@ -38,9 +38,9 @@ const CATEGORY_THEMES = [
 
 export function ProductsSection({ onInquire }: ProductsSectionProps) {
   return (
-    <section id="products" className="bg-white scroll-mt-[78px]">
+    <section id="products" className="bg-white scroll-mt-[120px] sm:scroll-mt-[140px] md:scroll-mt-[160px]">
       <div className="max-w-7xl mx-auto px-6 lg:px-8 py-20 lg:py-24">
-        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-10 border-b border-[#DFE6F0]">
+        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-10 border-b border-[#D8E4F4]">
           <div className="max-w-2xl">
             <p className="text-[14px] font-bold text-[#0022B0] mb-3">
               What We Work With
@@ -62,7 +62,7 @@ export function ProductsSection({ onInquire }: ProductsSectionProps) {
             return (
               <article
                 key={category.id}
-                className={`rounded-2xl border overflow-hidden flex flex-col justify-between transition-colors group ${theme.surface}`}
+                className={`rounded-2xl border overflow-hidden flex flex-col justify-between transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_12px_30px_rgba(0,34,176,0.1)] group ${theme.surface}`}
               >
                 <div className={`h-2 w-full ${theme.topBar}`} />
                 <div className="p-6 flex flex-col flex-1 justify-between">

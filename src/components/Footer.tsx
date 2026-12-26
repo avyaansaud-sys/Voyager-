@@ -10,11 +10,11 @@ export function Footer() {
           {/* Brand column with larger seal inside crisp white medallion */}
           <div className="md:col-span-6">
             <div className="flex flex-col sm:flex-row md:flex-col xl:flex-row items-start sm:items-center md:items-start xl:items-center gap-5 sm:gap-6">
-              <div className="w-40 h-40 sm:w-44 sm:h-44 xl:w-56 xl:h-56 rounded-full bg-white p-2 shrink-0 ring-4 ring-[#60A5FA]/35 shadow-[0_12px_36px_rgba(0,0,0,0.45)] flex items-center justify-center">
+              <div className="w-44 h-44 sm:w-48 sm:h-48 xl:w-60 xl:h-60 rounded-full bg-white p-1.5 shrink-0 flex items-center justify-center overflow-hidden">
                 <img
                   src={BRAND_LOGO_URL}
                   alt="Voyager Pharmaceuticals Pvt. Ltd. official company seal"
-                  className="w-full h-full object-contain contrast-[1.35] saturate-[1.4] brightness-[0.94] drop-shadow-[0_0_0.7px_rgba(0,34,176,0.75)]"
+                  className="w-full h-full rounded-full object-contain"
                 />
               </div>
               <div className="min-w-0">
@@ -60,10 +60,10 @@ export function Footer() {
 
           {/* Contact Information */}
           <div className="md:col-span-4">
-            <h3 className="text-[13px] font-bold text-[#99F6E4] mb-4">
+            <h3 className="text-[14px] font-bold text-[#99F6E4] mb-4">
               Contact Information
             </h3>
-            <ul className="space-y-2.5 text-sm text-[#DCEBFF]">
+            <ul className="space-y-2.5 text-[15px] font-medium text-[#DCEBFF]">
               <li>
                 <a
                   href={COMPANY_INFO.phoneHref}
@@ -94,15 +94,23 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 pt-6 border-t border-white/15 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-sm text-[#CBD5E1]">
+        <div className="mt-12 pt-6 border-t border-white/15 flex flex-col lg:flex-row lg:items-center justify-between gap-3 text-sm text-[#CBD5E1]">
           <p>
             &copy; {COMPANY_INFO.year}{' '}
             <span className="uppercase">{COMPANY_INFO.name}</span> All rights
             reserved.
           </p>
-          <p className="text-[15px] font-medium text-[#E6F2FF]">
-            No products are sold directly through this website.
-          </p>
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
+            <p className="text-[15px] font-medium text-[#E6F2FF]">
+              No products are sold directly through this website.
+            </p>
+            <a
+              href="#home"
+              className="text-xs font-semibold text-[#99F6E4] hover:text-white transition-colors whitespace-nowrap"
+            >
+              Back to top &uarr;
+            </a>
+          </div>
         </div>
       </div>
     </footer>

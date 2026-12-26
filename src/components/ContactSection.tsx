@@ -106,7 +106,7 @@ export function ContactSection({
   return (
     <section
       id="contact"
-      className="relative overflow-hidden bg-gradient-to-br from-[#EDF3FF] via-[#F2F9FD] to-[#E8F7F4] border-t border-[#D5E1F5] scroll-mt-[78px]"
+      className="relative overflow-hidden bg-gradient-to-br from-[#EDF3FF] via-[#F2F9FD] to-[#E8F7F4] border-t border-[#D5E1F5] scroll-mt-[120px] sm:scroll-mt-[140px] md:scroll-mt-[160px]"
     >
       <NepalLineMap
         variant="light"
@@ -131,7 +131,7 @@ export function ContactSection({
           {/* Left column: Colorful direct contact cards */}
           <div className="lg:col-span-5 space-y-4">
             {/* Phone */}
-            <div className="rounded-xl bg-[#EEF3FF] border border-[#C6D6FB] p-5 flex items-start justify-between gap-4">
+            <div className="rounded-xl bg-[#EEF3FF] border border-[#C6D6FB] p-5 flex items-start justify-between gap-4 transition-shadow duration-200 hover:shadow-[0_8px_22px_rgba(0,34,176,0.08)]">
               <div className="min-w-0">
                 <p className="text-xs font-bold text-[#0022B0] flex items-center gap-1.5">
                   <Phone className="w-4 h-4" />
@@ -165,7 +165,7 @@ export function ContactSection({
             </div>
 
             {/* Email */}
-            <div className="rounded-xl bg-[#E9F6FC] border border-[#B6DEF2] p-5 flex items-start justify-between gap-4">
+            <div className="rounded-xl bg-[#E9F6FC] border border-[#B6DEF2] p-5 flex items-start justify-between gap-4 transition-shadow duration-200 hover:shadow-[0_8px_22px_rgba(2,132,199,0.08)]">
               <div className="min-w-0">
                 <p className="text-xs font-bold text-[#0369A1] flex items-center gap-1.5">
                   <Mail className="w-4 h-4" />
@@ -199,7 +199,7 @@ export function ContactSection({
             </div>
 
             {/* Location */}
-            <div className="rounded-xl bg-[#E7F7F4] border border-[#B0E2DA] p-5">
+            <div className="rounded-xl bg-[#E7F7F4] border border-[#B0E2DA] p-5 transition-shadow duration-200 hover:shadow-[0_8px_22px_rgba(13,148,136,0.08)]">
               <p className="text-xs font-bold text-[#0F766E] flex items-center gap-1.5">
                 <MapPin className="w-4 h-4" />
                 Location
@@ -219,7 +219,7 @@ export function ContactSection({
             </div>
 
             {/* Hours */}
-            <div className="rounded-xl bg-[#F2EEFF] border border-[#D0C6FA] p-5">
+            <div className="rounded-xl bg-[#F2EEFF] border border-[#D0C6FA] p-5 transition-shadow duration-200 hover:shadow-[0_8px_22px_rgba(79,70,229,0.08)]">
               <p className="text-xs font-bold text-[#4338CA] flex items-center gap-1.5">
                 <Clock className="w-4 h-4" />
                 Business Hours
@@ -245,14 +245,14 @@ export function ContactSection({
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-semibold text-white bg-[#15803D] hover:bg-[#166534] rounded-lg transition-colors whitespace-nowrap shadow-sm"
+                  className="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-semibold text-white bg-[#15803D] hover:bg-[#166534] rounded-lg transition-colors whitespace-nowrap shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-[#15803D] focus-visible:ring-offset-2"
                 >
                   <MessageSquare className="w-4 h-4" />
                   WhatsApp
                 </a>
                 <a
                   href={COMPANY_INFO.viberHref}
-                  className="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-semibold text-white bg-[#6D28D9] hover:bg-[#5B21B6] rounded-lg transition-colors whitespace-nowrap shadow-sm"
+                  className="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-semibold text-white bg-[#6D28D9] hover:bg-[#5B21B6] rounded-lg transition-colors whitespace-nowrap shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-[#6D28D9] focus-visible:ring-offset-2"
                 >
                   <Phone className="w-4 h-4" />
                   Viber
@@ -261,7 +261,7 @@ export function ContactSection({
                   href={COMPANY_INFO.facebookHref}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-semibold text-white bg-[#1D4ED8] hover:bg-[#1E40AF] rounded-lg transition-colors whitespace-nowrap shadow-sm"
+                  className="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-semibold text-white bg-[#1D4ED8] hover:bg-[#1E40AF] rounded-lg transition-colors whitespace-nowrap shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1D4ED8] focus-visible:ring-offset-2"
                 >
                   <ExternalLink className="w-4 h-4" />
                   Facebook
@@ -298,7 +298,7 @@ export function ContactSection({
                       setChannel('whatsapp');
                       setPrepared(null);
                     }}
-                    className={`px-3.5 py-1.5 text-xs font-semibold rounded-md transition-colors whitespace-nowrap cursor-pointer ${
+                    className={`px-3.5 py-1.5 text-xs font-semibold rounded-md transition-colors whitespace-nowrap cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0022B0] ${
                       channel === 'whatsapp'
                         ? 'bg-[#0022B0] text-white'
                         : 'text-[#334155] hover:text-[#0022B0]'
@@ -314,7 +314,7 @@ export function ContactSection({
                       setChannel('email');
                       setPrepared(null);
                     }}
-                    className={`px-3.5 py-1.5 text-xs font-semibold rounded-md transition-colors whitespace-nowrap cursor-pointer ${
+                    className={`px-3.5 py-1.5 text-xs font-semibold rounded-md transition-colors whitespace-nowrap cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0022B0] ${
                       channel === 'email'
                         ? 'bg-[#0022B0] text-white'
                         : 'text-[#334155] hover:text-[#0022B0]'

@@ -55,7 +55,7 @@ export function NetworkSection() {
   return (
     <section
       id="network"
-      className="relative overflow-hidden bg-gradient-to-br from-[#F4F8FF] via-white to-[#EEF9F7] border-t border-[#D8E4F4] scroll-mt-[120px]"
+      className="relative overflow-hidden bg-gradient-to-br from-[#F4F8FF] via-white to-[#EEF9F7] border-t border-[#D8E4F4] scroll-mt-[120px] sm:scroll-mt-[140px] md:scroll-mt-[160px]"
     >
       <NepalLineMap
         variant="light"
@@ -88,12 +88,16 @@ export function NetworkSection() {
             return (
               <div
                 key={stat.label}
-                className={`rounded-2xl border overflow-hidden ${theme.card}`}
+                className={`rounded-2xl border overflow-hidden transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_10px_28px_rgba(0,34,176,0.09)] ${theme.card}`}
               >
                 <div className={`h-2 w-full ${theme.topBar}`} />
                 <div className="p-6">
                   <p
-                    className={`font-[var(--font-display)] font-extrabold tabular-nums text-[34px] sm:text-[38px] leading-none tracking-[-0.03em] ${theme.value}`}
+                    className={`font-[var(--font-display)] font-extrabold tabular-nums leading-none tracking-[-0.03em] ${
+                      stat.value.length > 6
+                        ? 'text-[26px] xl:text-[32px]'
+                        : 'text-[34px] xl:text-[38px]'
+                    } ${theme.value}`}
                   >
                     {stat.value}
                   </p>
@@ -218,7 +222,10 @@ export function NetworkSection() {
           </div>
 
           <div className="px-5 sm:px-6 py-4 bg-[#F4F8FF] border-t border-[#E5ECF7] flex flex-wrap items-center justify-between gap-3 text-sm text-[#334155]">
-            <p className="font-[var(--font-mono)] tabular-nums text-xs text-[#475569]">
+            <p
+              aria-live="polite"
+              className="font-[var(--font-mono)] tabular-nums text-xs text-[#475569]"
+            >
               Showing {filteredHospitals.length} of {PARTNER_HOSPITALS.length} partner hospitals
             </p>
             <p className="text-xs sm:text-sm text-[#334155]">

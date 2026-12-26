@@ -36,8 +36,14 @@ export default function App() {
 
   return (
     <div className="min-h-screen flex flex-col bg-white text-[#0B1528]">
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:px-4 focus:py-2 focus:bg-[#0022B0] focus:text-white focus:rounded-lg focus:text-sm focus:font-semibold focus:shadow-lg"
+      >
+        Skip to main content
+      </a>
       <Navbar onNavigateToContact={navigateToContact} />
-      <main className="flex-1">
+      <main id="main-content" className="flex-1">
         <HeroSection onNavigateToContact={navigateToContact} />
         <AboutSection onNavigateToContact={navigateToContact} />
         <ProductsSection onInquire={navigateToContact} />

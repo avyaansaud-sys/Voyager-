@@ -3,12 +3,35 @@ import { ChevronLeft, ChevronRight, X } from 'lucide-react';
 import { GALLERY_ITEMS } from '../data/siteData';
 import { SafeImage } from './SafeImage';
 
-const GALLERY_ACCENTS = [
-  'from-[#07164D]/80 via-[#0022B0]/25 to-transparent',
-  'from-[#07334A]/80 via-[#0284C7]/25 to-transparent',
-  'from-[#063A36]/80 via-[#0D9488]/25 to-transparent',
-  'from-[#1E1B5E]/80 via-[#4F46E5]/25 to-transparent',
-  'from-[#07164D]/80 via-[#0284C7]/25 to-transparent',
+const CARD_THEMES = [
+  {
+    border: 'border-[#C6D6FB] hover:border-[#0022B0]',
+    footer: 'bg-[#F5F8FF]',
+    title: 'text-[#0B1F66]',
+    cue: 'text-[#0022B0]',
+    bar: 'bg-[#0022B0]',
+  },
+  {
+    border: 'border-[#B6DEF2] hover:border-[#0284C7]',
+    footer: 'bg-[#F2FAFE]',
+    title: 'text-[#0B3C5D]',
+    cue: 'text-[#0369A1]',
+    bar: 'bg-[#0284C7]',
+  },
+  {
+    border: 'border-[#B0E2DA] hover:border-[#0D9488]',
+    footer: 'bg-[#F1FBF9]',
+    title: 'text-[#0B4A45]',
+    cue: 'text-[#0F766E]',
+    bar: 'bg-[#0D9488]',
+  },
+  {
+    border: 'border-[#D0C6FA] hover:border-[#4F46E5]',
+    footer: 'bg-[#F6F4FF]',
+    title: 'text-[#281E78]',
+    cue: 'text-[#4338CA]',
+    bar: 'bg-[#4F46E5]',
+  },
 ];
 
 export function GallerySection() {
@@ -49,7 +72,7 @@ export function GallerySection() {
   return (
     <section
       id="gallery"
-      className="bg-gradient-to-b from-white via-[#F4F8FF] to-white scroll-mt-[78px]"
+      className="bg-gradient-to-b from-white via-[#F4F8FF] to-white scroll-mt-[120px] sm:scroll-mt-[140px] md:scroll-mt-[160px]"
     >
       <div className="max-w-7xl mx-auto px-6 lg:px-8 py-20 lg:py-24">
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-10 border-b border-[#D8E4F4]">
@@ -62,19 +85,23 @@ export function GallerySection() {
             </h2>
           </div>
           <p className="text-[15px] leading-relaxed text-[#475569] max-w-md">
-            Imagery showcasing pharmaceutical products, sterile medicine
-            supplies, and modern institutional healthcare environments.
+            Photographs of our organized pharmaceutical shelves, specialty
+            medicines, and institutional supply stockroom.
           </p>
         </div>
 
-        {/* Colorful asymmetric bento gallery */}
+        {/* Balanced 4-row gallery (2 + 3 + 3 + 2 = 10) with unobstructed photo frames */}
         <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-5">
           {GALLERY_ITEMS.map((item, idx) => {
-            const colSpanClass =
-              idx === 0 || idx === 4 ? 'lg:col-span-3' : 'lg:col-span-2';
-            const heightClass =
-              idx === 0 || idx === 4 ? 'h-[260px] sm:h-[300px]' : 'h-[260px]';
-            const scrim = GALLERY_ACCENTS[idx % GALLERY_ACCENTS.length];
+            const isWideRow = idx === 0 || idx === 1 || idx === 8 || idx === 9;
+            const isPortraitRow = idx >= 5 && idx <= 7;
+            const colSpanClass = isWideRow ? 'lg:col-span-3' : 'lg:col-span-2';
+            const heightClass = isWideRow
+              ? 'h-[260px] sm:h-[310px]'
+              : isPortraitRow
+                ? 'h-[300px] sm:h-[330px]'
+                : 'h-[240px] sm:h-[255px]';
+            const theme = CARD_THEMES[idx % CARD_THEMES.length];
 
             return (
               <figure key={item.id} className={`${colSpanClass} group`}>
@@ -82,30 +109,24 @@ export function GallerySection() {
                   type="button"
                   onClick={() => setSelectedIndex(idx)}
                   aria-label={`View photo: ${item.title}`}
-                  className="block w-full text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0022B0] focus-visible:ring-offset-2 rounded-2xl cursor-pointer"
+                  className={`flex flex-col w-full h-full text-left overflow-hidden rounded-2xl bg-white border ${theme.border} shadow-[0_6px_22px_rgba(11,21,40,0.05)] hover:shadow-[0_12px_30px_rgba(0,34,176,0.12)] transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0022B0] focus-visible:ring-offset-2 cursor-pointer`}
                 >
-                  <div
-                    className={`relative overflow-hidden rounded-2xl bg-[#EEF3FF] ring-1 ring-[#C6D6FB] group-hover:ring-2 group-hover:ring-[#0284C7] transition-all ${heightClass}`}
-                  >
+                  <div className={`relative w-full overflow-hidden bg-[#EEF3FF] ${heightClass}`}>
                     <SafeImage
                       src={item.src}
                       alt={item.alt}
                       fallbackTitle={item.title}
-                      className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+                      className={`w-full h-full object-cover ${item.objectPosition ?? 'object-center'} transition-transform duration-300 group-hover:scale-[1.03]`}
                     />
-                    <div
-                      className={`absolute inset-0 bg-gradient-to-t ${scrim} opacity-95 transition-opacity duration-200 group-hover:opacity-100`}
-                    />
-                    <div className="absolute inset-x-0 bottom-0 p-5 flex items-end justify-between gap-4">
-                      <div>
-                        <p className="text-[16px] font-bold text-white leading-snug">
-                          {item.title}
-                        </p>
-                        <p className="text-xs font-medium text-[#E0F2FE] mt-1">
-                          View photo
-                        </p>
-                      </div>
-                    </div>
+                  </div>
+                  <div className={`h-1 w-full ${theme.bar}`} />
+                  <div className={`px-5 py-3.5 flex-1 flex items-center justify-between gap-3 ${theme.footer}`}>
+                    <p className={`text-[15px] font-bold leading-snug ${theme.title}`}>
+                      {item.title}
+                    </p>
+                    <span className={`text-xs font-semibold whitespace-nowrap shrink-0 ${theme.cue}`}>
+                      View photo
+                    </span>
                   </div>
                 </button>
               </figure>
@@ -114,8 +135,7 @@ export function GallerySection() {
         </div>
 
         <p className="mt-7 text-[13px] text-[#5B6B82]">
-          Gallery images include illustrative healthcare and pharmaceutical
-          photographs.
+          Click any photograph to view the full uncropped image and details.
         </p>
       </div>
 

@@ -57,7 +57,7 @@ export function ServicesSection({ onInquire }: ServicesSectionProps) {
   return (
     <section
       id="services"
-      className="relative overflow-hidden bg-gradient-to-br from-[#F4F7FF] via-[#F7FBFF] to-[#EEF9F7] border-t border-[#D8E4F4] scroll-mt-[78px]"
+      className="relative overflow-hidden bg-gradient-to-br from-[#F4F7FF] via-[#F7FBFF] to-[#EEF9F7] border-t border-[#D8E4F4] scroll-mt-[120px] sm:scroll-mt-[140px] md:scroll-mt-[160px]"
     >
       <NepalLineMap
         variant="light"
@@ -114,7 +114,7 @@ export function ServicesSection({ onInquire }: ServicesSectionProps) {
             return (
               <article
                 key={service.number}
-                className={`rounded-2xl border overflow-hidden flex flex-col justify-between transition-colors ${theme.card}`}
+                className={`rounded-2xl border overflow-hidden flex flex-col justify-between transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_12px_30px_rgba(0,34,176,0.09)] ${theme.card}`}
               >
                 <div className={`h-1.5 w-full ${theme.topBar}`} />
                 <div className="p-7 flex flex-col flex-1 justify-between">

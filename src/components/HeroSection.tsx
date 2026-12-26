@@ -130,15 +130,14 @@ export function HeroSection({ onNavigateToContact }: HeroSectionProps) {
             </div>
 
             <div className="lg:col-span-5">
-              <div className="relative h-[300px] sm:h-[400px] lg:h-full lg:min-h-[480px] w-full overflow-hidden rounded-2xl bg-[#0B2266] ring-4 ring-white/20 shadow-[0_24px_60px_rgba(7,22,77,0.45)]">
+              <div className="relative h-[420px] sm:h-[520px] lg:h-full lg:min-h-[540px] w-full overflow-hidden rounded-2xl bg-[#0B2266] ring-4 ring-white/25 shadow-[0_24px_60px_rgba(7,22,77,0.45)]">
                 <SafeImage
                   src={IMAGES.heroClinical}
-                  alt="Modern institutional hospital pharmacy interior with neatly arranged glass vials and IV fluid bags"
+                  alt="Voyager Pharmaceuticals Pvt. Ltd. building exterior featuring the official blue signboard reading Kathmandu, Nepal, Since 2019"
                   loading="eager"
-                  fallbackTitle="Institutional Medical Supply"
-                  className="w-full h-full object-cover"
+                  fallbackTitle="Voyager Pharmaceuticals Pvt. Ltd."
+                  className="w-full h-full object-cover object-[center_82%]"
                 />
-                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#07164D]/35 via-transparent to-transparent" />
               </div>
             </div>
           </div>
@@ -153,7 +152,7 @@ export function HeroSection({ onNavigateToContact }: HeroSectionProps) {
             return (
               <div
                 key={pillar.title}
-                className={`rounded-xl border overflow-hidden ${theme.card}`}
+                className={`rounded-xl border overflow-hidden transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_10px_28px_rgba(0,34,176,0.09)] ${theme.card}`}
               >
                 <div className={`h-1.5 w-full ${theme.topBar}`} />
                 <div className="p-5 flex flex-col gap-1.5">

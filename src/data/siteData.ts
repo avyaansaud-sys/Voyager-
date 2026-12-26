@@ -1,11 +1,17 @@
-export const BRAND_LOGO_URL = '/assets/aistudio/Voyager_Pharmaceuticals_Blue_Seal_82d4ec6c.png';
+export const BRAND_LOGO_URL = '/assets/aistudio/voyager_seal_clean.png';
 
 export const IMAGES = {
-  heroClinical: '/src/assets/images/hero_pharma_clinical_1798075367619.jpg',
-  aboutVials: '/src/assets/images/about_vials_display_1798075367439.jpg',
-  institutionalSupply: '/src/assets/images/institutional_hospital_supply_1798075368119.jpg',
-  galleryIvSpecialty: '/src/assets/images/gallery_iv_specialty_1798075367950.jpg',
-  galleryStorage: '/src/assets/images/gallery_pharma_storage_1798075368810.jpg',
+  heroClinical: '/assets/aistudio/Voyager_Pharmaceuticals_Building_Sign_b19a1baa.png',
+  gallerySupplyShelves: '/assets/aistudio/Organized_Pharmacy_Supply_Shelves_2993429c.png',
+  aboutVials: '/assets/aistudio/Designer__7__08c5e09d.png',
+  institutionalSupply: '/assets/aistudio/Designer__2__9918e568.png',
+  galleryCriticalCare: '/assets/aistudio/Organized_Pharmacy_Shelf_with_Spaced_Medicine_Boxes_828f0358.png',
+  galleryAmpoules: '/assets/aistudio/WhatsApp_Image_2026-12-26_at_4.50.36_PM__3__4661dce5.jpeg',
+  galleryAnesthesiaIv: '/assets/aistudio/Designer__3__c5a1ec07.png',
+  gallerySpecialtyShelves: '/assets/aistudio/Organized_Pharmacy_Medication_Shelves_2ddd29f3.png',
+  galleryMeropenemShelf: '/assets/aistudio/pharmacy_shelf_2_enhanced_2632f6ad.jpg',
+  galleryOrnidazoleLiquid: '/assets/aistudio/pharmacy_shelf_enhanced_0ff857a5.jpg',
+  galleryWarehouseDispatch: '/assets/aistudio/WhatsApp_Image_2026-12-26_at_4.50.34_PM_4df65c77.jpeg',
 } as const;
 
 export const COMPANY_INFO = {
@@ -277,46 +283,81 @@ export interface GalleryItem {
   alt: string;
   title: string;
   caption: string;
-  span?: 'wide' | 'normal';
+  objectPosition?: string;
 }
 
 export const GALLERY_ITEMS: GalleryItem[] = [
   {
-    id: 'clinical-interior',
-    src: IMAGES.heroClinical,
-    alt: 'Modern institutional hospital pharmacy interior with neatly aligned glass vials and IV fluid bags',
-    title: 'Institutional Pharmacy Environment',
-    caption: 'Illustrative healthcare setting organized for precision specialty supply.',
-    span: 'wide',
+    id: 'supply-shelves',
+    src: IMAGES.gallerySupplyShelves,
+    alt: 'Organized blue-trimmed institutional pharmacy shelves stocked with antiseptics, specialty medicines, and healthcare supplies',
+    title: 'Organized Pharmacy Supply Shelves',
+    caption: 'Bright, structured blue-trimmed shelving stocked with specialty medicines, antiseptics, and institutional healthcare supplies.',
   },
   {
-    id: 'vials-display',
-    src: IMAGES.aboutVials,
-    alt: 'Illustrative display of clear glass medicine vials, amber ampoules, and IV fluid bottles on frosted glass shelves',
-    title: 'Vials, Ampoules & IV Fluids',
-    caption: 'Illustrative display of glass vials, ampoules, and sterile fluid containers.',
-  },
-  {
-    id: 'procurement-desk',
+    id: 'coordination-room',
     src: IMAGES.institutionalSupply,
-    alt: 'Healthcare professional reviewing medical supply records at a clean institutional workspace',
-    title: 'Supply Coordination Workspace',
-    caption: 'Practical inquiry handling and documentation for hospital procurement teams.',
+    alt: 'Institutional pharmaceutical stock and coordination room with full-wall blue-trimmed shelves and workspace desk',
+    title: 'Stock & Coordination Room',
+    caption: 'Full-wall medication storage paired with our dedicated institutional supply coordination workspace.',
   },
   {
-    id: 'iv-specialty',
-    src: IMAGES.galleryIvSpecialty,
-    alt: 'Sterile IV fluid bags, vials, ampoules, and sealed syringes on a clean stone and glass surface',
-    title: 'Sterile & Specialty Essentials',
-    caption: 'Illustrative showcase of IV fluids, sealed ampoules, and clinical disposables.',
+    id: 'critical-care-injectables',
+    src: IMAGES.galleryCriticalCare,
+    alt: 'Shelf displaying Polymyxin B for Injection USP 500,000 Units and Colistimethate Sodium Velcol 2MIU vials',
+    title: 'Critical Care Injectables',
+    caption: 'Higher antibiotics and critical care injectables including Polymyxin B and Colistimethate Sodium (Velcol).',
   },
   {
-    id: 'storage-corridor',
-    src: IMAGES.galleryStorage,
-    alt: 'Clean climate-controlled pharmaceutical storage corridor with white shelving and medical containers',
-    title: 'Organized Healthcare Storage',
-    caption: 'Clean, structured storage environment reflecting institutional standards.',
-    span: 'wide',
+    id: 'lmw-heparin-shelf',
+    src: IMAGES.aboutVials,
+    alt: 'Organized shelving stocked with Enoxaparin Sodium LMW Heparin pre-filled syringes including Cutena, Swinoxa, and M-NOXA',
+    title: 'LMW Heparin & Specialty Injections',
+    caption: 'Pre-filled Enoxaparin Sodium (LMW Heparin) syringes alongside specialty injectable formulations.',
+  },
+  {
+    id: 'sterile-ampoules',
+    src: IMAGES.galleryAmpoules,
+    alt: 'Close-up of amber glass Metoclopramide Hydrochloride injection ampoules lined up in blister trays',
+    title: 'Sterile Glass Injection Ampoules',
+    caption: 'Carefully packaged amber glass injection ampoules prepared for clinical and hospital distribution.',
+  },
+  {
+    id: 'anesthesia-iv-shelf',
+    src: IMAGES.galleryAnesthesiaIv,
+    alt: 'Blue-trimmed shelves stocked with Lidocaine injection, Onitron, Paracetamol IV infusions, and Metronidazole',
+    title: 'Anesthesia & IV Infusion Shelf',
+    caption: 'Hospital-grade anesthesia, antiemetic, analgesic, and IV infusion lines neatly organized by category.',
+  },
+  {
+    id: 'specialty-medication-shelves',
+    src: IMAGES.gallerySpecialtyShelves,
+    alt: 'Multi-tier blue-trimmed shelves containing INTIMA-VT, Cutena, Savmoca, M-NOXA Enoxaparin Sodium, and P-GUT',
+    title: 'Specialty Medication Stock',
+    caption: 'Multi-tier storage dedicated to gynecological care, LMW Heparin injections, and gastric therapy.',
+  },
+  {
+    id: 'ornidazole-oral-liquids',
+    src: IMAGES.galleryOrnidazoleLiquid,
+    alt: 'Shelves stocked with Ornidazole Infusion 500mg IV boxes and amber bottles of oral liquid preparations',
+    title: 'Ornidazole IV Infusions & Liquids',
+    caption: 'Dedicated shelving for Ornidazole IV infusions and oral liquid formulations ready for dispatch.',
+    objectPosition: 'object-center',
+  },
+  {
+    id: 'meropenem-zolin-shelf',
+    src: IMAGES.galleryMeropenemShelf,
+    alt: 'Pharmacy shelves stocked with Meropenem Injection Ronem, Zolin, Dextrose 50%, Frusemide, and Enoxaparin Sodium',
+    title: 'Meropenem, Zolin & Specialty Shelf',
+    caption: 'In-stock higher antibiotics, emergency injections, dextrose solutions, and hospital formulations.',
+  },
+  {
+    id: 'warehouse-dispatch',
+    src: IMAGES.galleryWarehouseDispatch,
+    alt: 'Warehouse stockroom holding bulk IV fluid cartons, cold-chain refrigerator unit, and boxed pharmaceutical dispatches',
+    title: 'Bulk IV Fluids & Dispatch Stockroom',
+    caption: 'Active institutional stockroom handling bulk IV fluid cartons, cold-chain storage, and order fulfillment.',
+    objectPosition: 'object-[center_35%]',
   },
 ];
 

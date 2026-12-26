@@ -62,8 +62,8 @@ export function InstitutionalSection({ onInquire }: InstitutionalSectionProps) {
             <div className="overflow-hidden rounded-2xl bg-[#0B2266] ring-4 ring-white/20 shadow-[0_20px_50px_rgba(7,22,77,0.4)] h-[300px] sm:h-[380px] lg:h-full lg:min-h-[420px]">
               <SafeImage
                 src={IMAGES.institutionalSupply}
-                alt="Hospital procurement coordinator reviewing medical supply inventory at a clean desk"
-                fallbackTitle="Institutional Supply Coordination"
+                alt="Institutional pharmaceutical stock and coordination room with full-wall blue-trimmed shelves and supply workspace"
+                fallbackTitle="Institutional Stock & Coordination Room"
                 className="w-full h-full object-cover"
               />
             </div>
