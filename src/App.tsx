@@ -11,6 +11,7 @@ import { ProductsSection } from './components/ProductsSection';
 import { ServicesSection } from './components/ServicesSection';
 import { InstitutionalSection } from './components/InstitutionalSection';
 import { GallerySection } from './components/GallerySection';
+import { NetworkSection } from './components/NetworkSection';
 import { ContactSection } from './components/ContactSection';
 import { Footer } from './components/Footer';
 
@@ -43,6 +44,7 @@ export default function App() {
         <ServicesSection onInquire={navigateToContact} />
         <InstitutionalSection onInquire={navigateToContact} />
         <GallerySection />
+        <NetworkSection />
         <ContactSection
           selectedTopic={selectedTopic}
           onTopicChange={setSelectedTopic}

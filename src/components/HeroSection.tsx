@@ -59,29 +59,48 @@ export function HeroSection({ onNavigateToContact }: HeroSectionProps) {
 
         <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 pt-12 lg:pt-16 pb-14 lg:pb-20">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
-            <div className="lg:col-span-6 flex flex-col justify-center py-2 lg:py-4">
-              {/* Clean brand text lockup (logo kept only in header and footer) */}
-              <div className="mb-6">
-                <p className="font-[var(--font-display)] text-[19px] sm:text-[22px] font-extrabold text-white tracking-[-0.02em] leading-tight">
-                  {COMPANY_INFO.name}
-                </p>
-              </div>
-
-              <h1 className="font-[var(--font-display)] text-[clamp(2.3rem,4.2vw,3.65rem)] font-extrabold leading-[1.08] tracking-[-0.03em] text-white max-w-xl">
-                Institutional Medical Supply in Nepal.
+            <div className="lg:col-span-7 flex flex-col justify-center py-2 lg:py-4">
+              <h1 className="font-[var(--font-display)] text-[clamp(2rem,3.6vw,3.15rem)] font-extrabold leading-[1.1] tracking-[-0.03em] text-white max-w-2xl">
+                Your Trusted Partner in Institutional Healthcare Supplies.
               </h1>
 
-              <p className="mt-5 text-[16px] lg:text-[17px] leading-[1.68] text-[#E6F0FF] max-w-[54ch]">
-                Supplying specialty medicines—critical care, anesthesia, higher
-                antibiotics, IV fluids, respiratory, anticancer, and LMW
-                Heparin—to hospitals, clinics, and healthcare institutions
-                across Nepal.
-              </p>
+              <div className="mt-5 space-y-4 text-[15px] lg:text-[16px] leading-[1.68] text-[#E6F0FF] max-w-[65ch]">
+                <p>
+                  Established in 2019, Voyager Pharmaceuticals Pvt. Ltd. is a
+                  Nepal-based institutional healthcare supply company specializing
+                  in the procurement and distribution of quality
+                  pharmaceuticals, specialty medicines, medical equipment,
+                  surgical consumables, hospital chemicals, and comprehensive
+                  healthcare supplies. We serve hospitals, clinics, and
+                  healthcare institutions across Nepal, providing a diverse range
+                  of products to meet their clinical, diagnostic, surgical, and
+                  institutional requirements.
+                </p>
+                <p>
+                  Our product portfolio encompasses Critical Care, Anesthesia
+                  and Emergency Medicines; Higher Antibiotics and Specialty
+                  Pharmaceuticals; IV Fluids and Infusion Solutions; Respiratory
+                  Care Medicines; Anticancer and Oncology Medicines; Contrast
+                  Media; Vaccines and Cold Chain Biologics; Surgical Consumables
+                  and Medical Disposables; Hospital Instruments and Medical
+                  Equipment; Hospital Chemicals, Disinfectants and Antiseptics;
+                  Infection Control and Sterilization Supplies; Laboratory and
+                  Diagnostic Consumables; and General Hospital Supplies and
+                  Consumables.
+                </p>
+                <p>
+                  With a strong commitment to product quality, reliable
+                  sourcing, professional service, and efficient supply
+                  management, we strive to establish lasting partnerships with
+                  healthcare institutions and support the delivery of quality
+                  healthcare services throughout Nepal.
+                </p>
+              </div>
 
               <div className="mt-8 flex flex-wrap items-center gap-4 sm:gap-5">
                 <button
                   type="button"
-                  onClick={() => onNavigateToContact('Institutional Medicine Supply')}
+                  onClick={() => onNavigateToContact('Institutional Supply Management')}
                   className="inline-flex items-center justify-center gap-2 px-6 py-3.5 text-[15px] font-semibold text-[#0022B0] bg-white hover:bg-[#E8F4FF] transition-colors rounded-lg whitespace-nowrap shrink-0 shadow-[0_8px_24px_rgba(7,22,77,0.28)] cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#0022B0]"
                 >
                   Discuss Supply Requirements
@@ -110,8 +129,8 @@ export function HeroSection({ onNavigateToContact }: HeroSectionProps) {
               </div>
             </div>
 
-            <div className="lg:col-span-6">
-              <div className="relative h-[300px] sm:h-[400px] lg:h-full lg:min-h-[460px] w-full overflow-hidden rounded-2xl bg-[#0B2266] ring-4 ring-white/20 shadow-[0_24px_60px_rgba(7,22,77,0.45)]">
+            <div className="lg:col-span-5">
+              <div className="relative h-[300px] sm:h-[400px] lg:h-full lg:min-h-[480px] w-full overflow-hidden rounded-2xl bg-[#0B2266] ring-4 ring-white/20 shadow-[0_24px_60px_rgba(7,22,77,0.45)]">
                 <SafeImage
                   src={IMAGES.heroClinical}
                   alt="Modern institutional hospital pharmacy interior with neatly arranged glass vials and IV fluid bags"

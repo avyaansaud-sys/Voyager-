@@ -9,17 +9,17 @@ interface AboutSectionProps {
 
 const ABOUT_POINTS = [
   {
-    text: 'A practical conversation built around your institution’s specific requirements.',
+    text: 'Established in 2019 with a focus on lasting institutional healthcare partnerships.',
     card: 'bg-[#EEF3FF] border-[#C6D6FB]',
     num: 'text-[#0022B0]',
   },
   {
-    text: 'Product details and availability updates to help your team plan supply.',
+    text: 'Full-spectrum sourcing across specialty medicines, biologics, equipment, chemicals, and consumables.',
     card: 'bg-[#E9F6FC] border-[#B6DEF2]',
     num: 'text-[#0369A1]',
   },
   {
-    text: 'A direct point of contact supporting hospitals and clinics across Nepal.',
+    text: 'Product quality, reliable sourcing, professional service, and efficient supply management.',
     card: 'bg-[#E7F7F4] border-[#B0E2DA]',
     num: 'text-[#0F766E]',
   },
@@ -66,30 +66,29 @@ export function AboutSection({ onNavigateToContact }: AboutSectionProps) {
             </p>
 
             <h2 className="font-[var(--font-display)] text-[clamp(1.8rem,3.2vw,2.6rem)] font-extrabold leading-[1.15] tracking-[-0.025em] text-[#0B1528] max-w-2xl">
-              Helping healthcare teams source specialty medicines.
+              Supporting clinical, diagnostic, surgical, and institutional care.
             </h2>
 
             <div className="mt-6 space-y-4 text-[16px] leading-[1.7] text-[#334155] max-w-[65ch]">
               <p>
-                At Voyager Pharmaceuticals Pvt. Ltd., our focus is simple: make
-                medicine supply easier to discuss and plan. As a medicine
-                supplier in Nepal, we help healthcare
-                teams review pharmaceutical products and get clear answers to
-                their supply questions.
+                Since 2019, Voyager Pharmaceuticals Pvt. Ltd. has focused on
+                procurement and distribution of quality pharmaceuticals,
+                specialty medicines, medical equipment, surgical consumables,
+                hospital chemicals, and comprehensive healthcare supplies for
+                institutions across Nepal.
               </p>
               <p>
-                Every inquiry starts with what you need. Whether you are
-                sourcing critical care medicines, anesthesia medicines, higher
-                antibiotics, or IV fluids, our team discusses product details
-                and current availability. Our range also includes respiratory
-                medicines, anticancer medicines, and LMW Heparin (Low Molecular
-                Weight Heparin).
+                Every inquiry starts with what your departments need—whether
+                critical care, anesthesia and emergency medicines, higher
+                antibiotics, IV fluids, oncology, respiratory care, contrast
+                media, vaccines and cold-chain biologics, or laboratory and
+                infection-control supplies.
               </p>
               <p>
-                For hospitals, clinics, and other healthcare institutions, our
-                institutional supply service gives procurement teams one reliable
-                place to consolidate requirements—keeping every conversation
-                practical, clear, and focused on your next step.
+                Our goal is straightforward: give hospitals, clinics, and
+                healthcare institutions one dependable partner that keeps supply
+                discussions clear, responsive, and grounded in quality and
+                efficient supply management.
               </p>
             </div>
 

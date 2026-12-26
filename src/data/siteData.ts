@@ -11,9 +11,10 @@ export const IMAGES = {
 export const COMPANY_INFO = {
   name: 'Voyager Pharmaceuticals Pvt. Ltd.',
   shortName: 'Voyager Pharmaceuticals',
-  tagline: 'Your Partner in Pharmaceutical Excellence.',
+  established: 2019,
+  tagline: 'Your Trusted Partner in Institutional Healthcare Supplies.',
   summary:
-    'Specialty medicines and medical supply for healthcare institutions across Nepal.',
+    'Established in 2019, procuring and distributing quality pharmaceuticals, specialty medicines, medical equipment, surgical consumables, hospital chemicals, and comprehensive healthcare supplies across Nepal.',
   phoneDisplay: '+977 9765009991',
   phoneHref: 'tel:+9779765009991',
   whatsappNumber: '9779765009991',
@@ -38,6 +39,7 @@ export const NAV_ITEMS: NavItem[] = [
   { label: 'Products', href: '#products' },
   { label: 'Services', href: '#services' },
   { label: 'Gallery', href: '#gallery' },
+  { label: 'Network', href: '#network' },
   { label: 'Contact', href: '#contact' },
 ];
 
@@ -48,16 +50,19 @@ export interface CommitmentPillar {
 
 export const COMMITMENT_PILLARS: CommitmentPillar[] = [
   {
-    title: 'Quality-Focused Approach',
-    description: 'Healthcare-focused service, handling, and documentation standards.',
+    title: 'Established in 2019',
+    description:
+      'Serving hospitals, clinics, and healthcare institutions across Nepal.',
   },
   {
-    title: 'Professional Support',
-    description: 'Direct coordination for hospital and institutional medicine requirements.',
+    title: 'Quality & Reliable Sourcing',
+    description:
+      'Focused on product quality, professional service, and efficient supply management.',
   },
   {
-    title: 'Institutional Supply',
-    description: 'Built for hospitals, clinics, and healthcare institutions across Nepal.',
+    title: 'Comprehensive Portfolio',
+    description:
+      'Pharmaceuticals, biologics, medical equipment, surgical consumables, and hospital chemicals.',
   },
   {
     title: 'Direct Contact',
@@ -76,44 +81,49 @@ export interface ProductCategory {
 
 export const PRODUCT_CATEGORIES: ProductCategory[] = [
   {
-    id: 'pharmaceutical-products',
+    id: 'pharmaceuticals-biologics',
     index: '01',
-    title: 'Pharmaceutical Products',
-    scope: 'Core Institutional Range',
+    title: 'Specialty Medicines & Biologics',
+    scope: 'Clinical & Oncology Care',
     description:
-      'Specialty and prescription formulations supplied for hospital pharmacies, clinical departments, and institutional procurement teams.',
-    inquiryTopic: 'Pharmaceutical Products',
+      'Critical care, anesthesia, emergency medicines, higher antibiotics, IV fluids, respiratory, anticancer/oncology medicines, contrast media, vaccines, and cold-chain biologics.',
+    inquiryTopic: 'Specialty Medicines & Biologics',
   },
   {
-    id: 'medical-essentials',
+    id: 'surgical-consumables',
     index: '02',
-    title: 'Medical Essentials',
-    scope: 'Clinical Support Supplies',
+    title: 'Surgical & Medical Consumables',
+    scope: 'OT, Ward & General Supply',
     description:
-      'Essential medical supplies and day-to-day healthcare consumables supporting wards, outpatient clinics, and care facilities.',
-    inquiryTopic: 'Medical Essentials',
+      'Surgical consumables, medical disposables, and general hospital supplies and consumables tailored for routine and high-volume care.',
+    inquiryTopic: 'Surgical Consumables & Medical Disposables',
   },
   {
-    id: 'health-wellness',
+    id: 'equipment-diagnostics',
     index: '03',
-    title: 'Health & Wellness',
-    scope: 'Supportive Healthcare',
+    title: 'Equipment & Lab Diagnostics',
+    scope: 'Instruments & Testing',
     description:
-      'Everyday health and wellness essentials available for inquiry alongside broader institutional healthcare requirements.',
-    inquiryTopic: 'Health & Wellness',
+      'Hospital instruments, medical equipment, and laboratory and diagnostic consumables supporting accurate clinical assessment and care.',
+    inquiryTopic: 'Hospital Instruments & Medical Equipment',
   },
   {
-    id: 'personal-care',
+    id: 'chemicals-infection-control',
     index: '04',
-    title: 'Personal Care',
-    scope: 'General Healthcare',
+    title: 'Chemicals & Infection Control',
+    scope: 'Safety & Sterilization',
     description:
-      'Selected personal care and general hygiene products to complement broader facility and clinic supply inquiries.',
-    inquiryTopic: 'Personal Care',
+      'Hospital chemicals, disinfectants, antiseptics, infection control products, and sterilization supplies for compliant healthcare facilities.',
+    inquiryTopic: 'Hospital Chemicals, Disinfectants & Antiseptics',
   },
 ];
 
-export type ServiceFilter = 'all' | 'hospital' | 'therapeutic' | 'institutional';
+export type ServiceFilter =
+  | 'all'
+  | 'medicines'
+  | 'consumables'
+  | 'equipment'
+  | 'infection';
 
 export interface ServiceItem {
   number: string;
@@ -122,92 +132,143 @@ export interface ServiceItem {
   group: Exclude<ServiceFilter, 'all'>;
   description: string;
   inquiryTopic: string;
-  featured?: boolean;
 }
 
 export const SERVICE_ITEMS: ServiceItem[] = [
   {
     number: '01',
-    title: 'Anesthesia Medicines',
-    setting: 'Operating Theatres · Surgical Units',
-    group: 'hospital',
+    title: 'Critical Care, Anesthesia & Emergency Medicines',
+    setting: 'ICU · Operating Theatres · ER',
+    group: 'medicines',
     description:
-      'Dedicated inquiries covering anesthesia formulations for surgical teams, hospital operating theatres, and procedural clinics.',
-    inquiryTopic: 'Anesthesia Medicines',
-    featured: true,
+      'Dedicated institutional supply inquiries for critical care, anesthesia, and emergency medicine requirements across acute-care departments.',
+    inquiryTopic: 'Critical Care, Anesthesia & Emergency Medicines',
   },
   {
     number: '02',
-    title: 'Critical Care Medicines',
-    setting: 'ICU · Emergency Departments',
-    group: 'hospital',
+    title: 'Higher Antibiotics & Specialty Pharmaceuticals',
+    setting: 'Inpatient & Specialty Care',
+    group: 'medicines',
     description:
-      'Focused supply coordination for intensive care and emergency medicine requirements across hospitals and referral centers.',
-    inquiryTopic: 'Critical Care Medicines',
-    featured: true,
+      'Procurement and availability coordination for higher antibiotics and specialized pharmaceutical formulations used in hospital care.',
+    inquiryTopic: 'Higher Antibiotics & Specialty Pharmaceuticals',
   },
   {
     number: '03',
-    title: 'Higher Antibiotics',
-    setting: 'Inpatient & Specialty Care',
-    group: 'therapeutic',
+    title: 'IV Fluids & Infusion Solutions',
+    setting: 'Wards · Theatre · Outpatient',
+    group: 'medicines',
     description:
-      'Availability discussions and institutional ordering support for advanced antibiotic lines used in inpatient clinical settings.',
-    inquiryTopic: 'Higher Antibiotics',
+      'Information and supply planning for IV fluids and infusion solutions supporting daily inpatient, surgical, and emergency care.',
+    inquiryTopic: 'IV Fluids & Infusion Solutions',
   },
   {
     number: '04',
-    title: 'Full Range of IV Fluids',
-    setting: 'Wards · Theatre · Outpatient',
-    group: 'hospital',
+    title: 'Respiratory Care Medicines',
+    setting: 'Pulmonology · General Care',
+    group: 'medicines',
     description:
-      'Information and supply planning for a complete range of intravenous fluid solutions tailored to routine and high-volume care.',
-    inquiryTopic: 'Full Range of IV Fluids',
+      'Product details and current availability guidance for respiratory care medicines across clinics and hospital departments.',
+    inquiryTopic: 'Respiratory Care Medicines',
   },
   {
     number: '05',
-    title: 'Respiratory Medicines',
-    setting: 'Pulmonology · General Care',
-    group: 'therapeutic',
+    title: 'Anticancer & Oncology Medicines',
+    setting: 'Oncology Departments · Centers',
+    group: 'medicines',
     description:
-      'Product details and current availability guidance for respiratory medicine requirements across clinics and hospital wards.',
-    inquiryTopic: 'Respiratory Medicines',
+      'Focused, responsive supply inquiries for anticancer and oncology medicine requirements for healthcare institutions.',
+    inquiryTopic: 'Anticancer & Oncology Medicines',
   },
   {
     number: '06',
-    title: 'LMW Heparin',
-    setting: 'Low Molecular Weight Heparin',
-    group: 'therapeutic',
+    title: 'Contrast Media',
+    setting: 'Radiology · Imaging Units',
+    group: 'equipment',
     description:
-      'Direct inquiry support for Low Molecular Weight Heparin formulations, including current product details and institutional availability.',
-    inquiryTopic: 'LMW Heparin (Low Molecular Weight Heparin)',
+      'Direct inquiry support for contrast media used in diagnostic imaging and radiology departments across hospitals and centers.',
+    inquiryTopic: 'Contrast Media',
   },
   {
     number: '07',
-    title: 'Anticancer Medicines',
-    setting: 'Oncology Departments · Centers',
-    group: 'therapeutic',
+    title: 'Vaccines & Cold Chain Biologics',
+    setting: 'Immunization · Cold-Chain Care',
+    group: 'medicines',
     description:
-      'Confidential, responsive inquiries regarding our anticancer medicine range and current availability for healthcare institutions.',
-    inquiryTopic: 'Anticancer Medicines',
+      'Availability discussions and careful coordination for vaccines and cold-chain biologics requiring reliable handling standards.',
+    inquiryTopic: 'Vaccines & Cold Chain Biologics',
   },
   {
     number: '08',
-    title: 'Institutional Medicine Supply',
-    setting: 'Hospitals & Clinics Across Nepal',
-    group: 'institutional',
+    title: 'Surgical Consumables & Medical Disposables',
+    setting: 'Surgical Units · Procedure Rooms',
+    group: 'consumables',
     description:
-      'Consolidated procurement conversations to organize recurring and specialty institutional orders.',
-    inquiryTopic: 'Institutional Medicine Supply',
-    featured: true,
+      'Consistent sourcing for surgical consumables and sterile medical disposables supporting operating theatres and clinical procedures.',
+    inquiryTopic: 'Surgical Consumables & Medical Disposables',
+  },
+  {
+    number: '09',
+    title: 'Hospital Instruments & Medical Equipment',
+    setting: 'Clinical & Institutional Infrastructure',
+    group: 'equipment',
+    description:
+      'Inquiry and procurement support for hospital instruments and medical equipment suited to clinical, surgical, and diagnostic settings.',
+    inquiryTopic: 'Hospital Instruments & Medical Equipment',
+  },
+  {
+    number: '10',
+    title: 'Hospital Chemicals, Disinfectants & Antiseptics',
+    setting: 'Hygiene · Facility Care',
+    group: 'infection',
+    description:
+      'Supply options for hospital-grade chemicals, disinfectants, and antiseptics supporting clean, safe patient-care environments.',
+    inquiryTopic: 'Hospital Chemicals, Disinfectants & Antiseptics',
+  },
+  {
+    number: '11',
+    title: 'Infection Control & Sterilization Supplies',
+    setting: 'CSSD · Wards · OT Safety',
+    group: 'infection',
+    description:
+      'Reliable sourcing of infection control and sterilization supplies to uphold strict clinical hygiene and safety standards.',
+    inquiryTopic: 'Infection Control & Sterilization Supplies',
+  },
+  {
+    number: '12',
+    title: 'Laboratory & Diagnostic Consumables',
+    setting: 'Pathology · Clinical Labs',
+    group: 'equipment',
+    description:
+      'Product details and supply coordination for laboratory and diagnostic consumables used in daily testing and hospital labs.',
+    inquiryTopic: 'Laboratory & Diagnostic Consumables',
+  },
+  {
+    number: '13',
+    title: 'General Hospital Supplies & Consumables',
+    setting: 'All Departments · Bulk Orders',
+    group: 'consumables',
+    description:
+      'Everyday general hospital supplies and consumables consolidated into clear, practical institutional procurement inquiries.',
+    inquiryTopic: 'General Hospital Supplies & Consumables',
+  },
+  {
+    number: '14',
+    title: 'Institutional Supply Management',
+    setting: 'Hospitals & Clinics Across Nepal',
+    group: 'consumables',
+    description:
+      'End-to-end procurement and distribution discussions helping healthcare institutions streamline recurring and specialty orders.',
+    inquiryTopic: 'Institutional Supply Management',
   },
 ];
 
 export const SERVICE_FILTERS: { id: ServiceFilter; label: string }[] = [
-  { id: 'all', label: 'All Specialties' },
-  { id: 'hospital', label: 'Hospital & ICU' },
-  { id: 'therapeutic', label: 'Therapeutic Lines' },
-  { id: 'institutional', label: 'Institutional' },
+  { id: 'all', label: 'All Supplies' },
+  { id: 'medicines', label: 'Medicines & Biologics' },
+  { id: 'consumables', label: 'Surgical & Supplies' },
+  { id: 'equipment', label: 'Equipment & Diagnostics' },
+  { id: 'infection', label: 'Infection Control' },
 ];
 
 export interface GalleryItem {
@@ -247,13 +308,13 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     src: IMAGES.galleryIvSpecialty,
     alt: 'Sterile IV fluid bags, vials, ampoules, and sealed syringes on a clean stone and glass surface',
     title: 'Sterile & Specialty Essentials',
-    caption: 'Illustrative showcase of IV fluids, sealed ampoules, and clinical supplies.',
+    caption: 'Illustrative showcase of IV fluids, sealed ampoules, and clinical disposables.',
   },
   {
     id: 'storage-corridor',
     src: IMAGES.galleryStorage,
     alt: 'Clean climate-controlled pharmaceutical storage corridor with white shelving and medical containers',
-    title: 'Organized Pharmaceutical Storage',
+    title: 'Organized Healthcare Storage',
     caption: 'Clean, structured storage environment reflecting institutional standards.',
     span: 'wide',
   },
@@ -261,18 +322,8 @@ export const GALLERY_ITEMS: GalleryItem[] = [
 
 export const INQUIRY_TOPICS = [
   'General Institutional Inquiry',
-  'Anesthesia Medicines',
-  'Critical Care Medicines',
-  'Higher Antibiotics',
-  'Full Range of IV Fluids',
-  'Respiratory Medicines',
-  'LMW Heparin (Low Molecular Weight Heparin)',
-  'Anticancer Medicines',
-  'Institutional Medicine Supply',
-  'Pharmaceutical Products',
-  'Medical Essentials',
-  'Health & Wellness',
-  'Personal Care',
+  'Specialty Medicines & Biologics',
+  ...SERVICE_ITEMS.map((item) => item.inquiryTopic),
 ];
 
 export function buildWhatsAppUrl(message: string): string {
@@ -282,3 +333,80 @@ export function buildWhatsAppUrl(message: string): string {
 export function buildMailtoUrl(subject: string, body: string): string {
   return `mailto:${COMPANY_INFO.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 }
+
+export interface NetworkStat {
+  value: string;
+  label: string;
+  detail?: string;
+}
+
+export const NETWORK_STATS: NetworkStat[] = [
+  {
+    value: '23+',
+    label: 'Partner Hospitals',
+    detail: '& Healthcare Institutions',
+  },
+  {
+    value: '200+',
+    label: 'Medicine Distributors',
+    detail: 'Regional supply partners',
+  },
+  {
+    value: '1,000+',
+    label: 'Local Pharmacies',
+    detail: 'Community access points',
+  },
+  {
+    value: 'Nationwide',
+    label: 'Coverage Across Nepal',
+    detail: 'Connecting providers nationwide',
+  },
+];
+
+export type PartnerRegion =
+  | 'all'
+  | 'kathmandu'
+  | 'bhaktapur'
+  | 'lalitpur'
+  | 'outside';
+
+export interface PartnerHospital {
+  no: number;
+  name: string;
+  address: string;
+  region: Exclude<PartnerRegion, 'all'>;
+}
+
+export const PARTNER_HOSPITALS: PartnerHospital[] = [
+  { no: 1, name: 'HAMS Hospital', address: 'Dhumbarahi, Kathmandu', region: 'kathmandu' },
+  { no: 2, name: 'Nagarik Community Teaching Hospital', address: 'Gatthaghar, Bhaktapur', region: 'bhaktapur' },
+  { no: 3, name: 'Motherland Hospital', address: 'Pepsicola, Kathmandu', region: 'kathmandu' },
+  { no: 4, name: 'Delta Hospital & Research Center', address: 'Kadaghari, Kathmandu', region: 'kathmandu' },
+  { no: 5, name: 'Bhaktapur Model Hospital', address: 'Lokanthali, Bhaktapur', region: 'bhaktapur' },
+  { no: 6, name: 'Bhaktapur International Hospital', address: 'Kaushaltar, Bhaktapur', region: 'bhaktapur' },
+  { no: 7, name: 'Kantipur Hospital', address: 'Subidhanagar, Tinkune, Kathmandu', region: 'kathmandu' },
+  { no: 8, name: 'Rhythm Neuropsychiatry Hospital and Research Center', address: 'Maharajgunj, Kathmandu', region: 'kathmandu' },
+  { no: 9, name: 'Mahakali Provincial Hospital', address: 'Mahendranagar, Kanchanpur', region: 'outside' },
+  { no: 10, name: 'Helios Hospital', address: 'Jawalakhel, Lalitpur', region: 'lalitpur' },
+  { no: 11, name: 'Patan International Hospital', address: 'Lalitpur', region: 'lalitpur' },
+  { no: 12, name: 'Phulkharka Gramin Hospital', address: 'Phulkharka, Dhading', region: 'outside' },
+  { no: 13, name: 'Barhabise Nagar Hospital', address: 'Barhabise, Sindhupalchok', region: 'outside' },
+  { no: 14, name: 'Seti Provincial Hospital', address: 'Dhangadhi, Kailali', region: 'outside' },
+  { no: 15, name: 'Barhabise Urban Eye Clinic', address: 'Barhabise, Sindhupalchok', region: 'outside' },
+  { no: 16, name: 'Jalbire Primary Health Care Center', address: 'Jalbire, Sindhupalchok', region: 'outside' },
+  { no: 17, name: 'Gautam Buddha International Cardiac Hospital', address: 'Balkumari, Lalitpur', region: 'lalitpur' },
+  { no: 18, name: 'Summit Hospital Pvt. Ltd.', address: 'Lokanthali, Bhaktapur', region: 'bhaktapur' },
+  { no: 19, name: 'Hope Hospital', address: 'Sinamangal, Kathmandu', region: 'kathmandu' },
+  { no: 20, name: 'Nepal-Bharat Maitri Hospital', address: 'Mitrapark, Kathmandu', region: 'kathmandu' },
+  { no: 21, name: 'Era International Hospital', address: 'Sorakhutte, Kathmandu', region: 'kathmandu' },
+  { no: 22, name: 'Swacon International Hospital Pvt. Ltd.', address: 'Battisputali, Kathmandu', region: 'kathmandu' },
+  { no: 23, name: 'Sumeru Hospital Pvt. Ltd.', address: 'Dhapakhel, Lalitpur', region: 'lalitpur' },
+];
+
+export const PARTNER_REGION_FILTERS: { id: PartnerRegion; label: string }[] = [
+  { id: 'all', label: 'All (23)' },
+  { id: 'kathmandu', label: 'Kathmandu' },
+  { id: 'bhaktapur', label: 'Bhaktapur' },
+  { id: 'lalitpur', label: 'Lalitpur' },
+  { id: 'outside', label: 'Outside Valley' },
+];

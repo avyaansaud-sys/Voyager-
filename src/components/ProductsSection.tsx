@@ -50,9 +50,9 @@ export function ProductsSection({ onInquire }: ProductsSectionProps) {
             </h2>
           </div>
           <p className="text-[15px] leading-relaxed text-[#475569] max-w-md">
-            Explore the categories of pharmaceutical and healthcare products you
-            can inquire about. Reach out to confirm the current range and
-            availability.
+            Four core institutional supply pillars covering pharmaceuticals,
+            biologics, surgical consumables, hospital equipment, diagnostics,
+            and infection control.
           </p>
         </div>
 

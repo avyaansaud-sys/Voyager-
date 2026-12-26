@@ -8,29 +8,34 @@ export function Footer() {
       <div className="max-w-7xl mx-auto px-6 lg:px-8 py-14 lg:py-16">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-10 lg:gap-12">
           {/* Brand column with larger seal inside crisp white medallion */}
-          <div className="md:col-span-5">
-            <div className="flex items-center gap-4 sm:gap-5">
-              <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-full bg-white p-2.5 shrink-0 shadow-lg flex items-center justify-center">
+          <div className="md:col-span-6">
+            <div className="flex flex-col sm:flex-row md:flex-col xl:flex-row items-start sm:items-center md:items-start xl:items-center gap-5 sm:gap-6">
+              <div className="w-40 h-40 sm:w-44 sm:h-44 xl:w-56 xl:h-56 rounded-full bg-white p-2 shrink-0 shadow-lg flex items-center justify-center">
                 <img
                   src={BRAND_LOGO_URL}
                   alt="Voyager Pharmaceuticals Pvt. Ltd. official company seal"
                   className="w-full h-full object-contain"
                 />
               </div>
-              <div>
-                <p className="font-[var(--font-display)] text-[19px] sm:text-[22px] font-extrabold text-white leading-tight">
-                  {COMPANY_INFO.name}
+              <div className="min-w-0">
+                <p className="font-[var(--font-display)] font-extrabold uppercase tracking-[0.02em] text-white leading-[1.08]">
+                  <span className="block text-[32px] sm:text-[38px] lg:text-[42px]">
+                    Voyager
+                  </span>
+                  <span className="block text-[19px] sm:text-[22px] lg:text-[25px] mt-1 sm:whitespace-nowrap">
+                    Pharmaceuticals Pvt. Ltd.
+                  </span>
                 </p>
               </div>
             </div>
 
-            <p className="mt-5 text-sm leading-relaxed text-[#CBD5E1] max-w-sm">
+            <p className="mt-5 text-sm leading-relaxed text-[#CBD5E1] max-w-md">
               {COMPANY_INFO.tagline} {COMPANY_INFO.summary}
             </p>
           </div>
 
           {/* Quick Links */}
-          <div className="md:col-span-3">
+          <div className="md:col-span-2">
             <h3 className="text-[14px] font-bold text-[#99F6E4] mb-4">
               Quick Links
             </h3>
@@ -91,7 +96,9 @@ export function Footer() {
 
         <div className="mt-12 pt-6 border-t border-white/15 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-sm text-[#CBD5E1]">
           <p>
-            &copy; {COMPANY_INFO.year} {COMPANY_INFO.name} All rights reserved.
+            &copy; {COMPANY_INFO.year}{' '}
+            <span className="uppercase">{COMPANY_INFO.name}</span> All rights
+            reserved.
           </p>
           <p className="text-[15px] font-medium text-[#E6F2FF]">
             No products are sold directly through this website.

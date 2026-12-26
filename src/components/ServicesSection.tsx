@@ -70,11 +70,11 @@ export function ServicesSection({ onInquire }: ServicesSectionProps) {
               How We Can Help
             </p>
             <h2 className="font-[var(--font-display)] text-[clamp(1.8rem,3.2vw,2.6rem)] font-extrabold leading-[1.15] tracking-[-0.025em] text-[#0B1528]">
-              Specialty Services &amp; Support
+              Complete Supply Portfolio &amp; Services
             </h2>
             <p className="mt-4 text-[16px] leading-[1.65] text-[#334155]">
-              Explore specialty medicines and institutional hospital supply in
-              Nepal. Select any category to start a direct availability inquiry
+              Filter by clinical area or select any of our 14 institutional
+              healthcare supply lines to start a direct availability inquiry
               with our team.
             </p>
           </div>

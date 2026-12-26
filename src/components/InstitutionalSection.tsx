@@ -24,25 +24,26 @@ export function InstitutionalSection({ onInquire }: InstitutionalSectionProps) {
           <div className="lg:col-span-6 flex flex-col justify-center">
             <div className="mb-6">
               <p className="font-[var(--font-display)] text-[15px] font-bold text-[#BAE6FD]">
-                Institutional Medical Supply
+                Institutional Healthcare Supplies · Est. 2019
               </p>
             </div>
 
             <h2 className="font-[var(--font-display)] text-[clamp(1.9rem,3.3vw,2.75rem)] font-extrabold leading-[1.12] tracking-[-0.025em] text-white max-w-xl">
-              Medical supplies for healthcare institutions.
+              Comprehensive supply partnerships for healthcare institutions.
             </h2>
 
             <p className="mt-5 text-[16px] leading-[1.7] text-[#E6F2FF] max-w-[54ch]">
-              We support hospitals, clinics, and healthcare institutions across
-              Nepal with specialty medicines and consolidated institutional
-              supply inquiries. Share your list of requirements so our team can
-              discuss availability and supply arrangements clearly.
+              We serve hospitals, clinics, and healthcare institutions across
+              Nepal with a diverse portfolio covering clinical, diagnostic,
+              surgical, and institutional requirements. Share your procurement
+              list so our team can discuss availability, sourcing, and supply
+              arrangements clearly.
             </p>
 
             <div className="mt-8">
               <button
                 type="button"
-                onClick={() => onInquire('Institutional Medicine Supply')}
+                onClick={() => onInquire('Institutional Supply Management')}
                 className="inline-flex items-center justify-center gap-2 px-6 py-3.5 text-[15px] font-semibold text-[#0022B0] bg-white hover:bg-[#E0F2FE] transition-colors rounded-lg whitespace-nowrap shrink-0 shadow-[0_8px_24px_rgba(7,22,77,0.28)] cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#0022B0]"
               >
                 Discuss Institutional Supply
@@ -51,7 +52,7 @@ export function InstitutionalSection({ onInquire }: InstitutionalSectionProps) {
             </div>
 
             <div className="mt-10 pt-6 border-t border-white/25 flex flex-wrap items-center gap-x-4 gap-y-2 text-[13px] text-[#DCEEFF]">
-              <span>Hospitals &amp; clinics</span>
+              <span>Clinical, diagnostic &amp; surgical requirements</span>
               <span aria-hidden="true">·</span>
               <span>Healthcare institutions across Nepal</span>
             </div>

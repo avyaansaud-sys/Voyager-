@@ -121,9 +121,9 @@ export function ContactSection({
             Get in Touch
           </h2>
           <p className="mt-4 text-[16px] leading-[1.65] text-[#334155]">
-            Have a question about our company, product availability, or
-            institutional supply? Reach us directly by phone, email, WhatsApp,
-            Viber, or Facebook.
+            Have a question about our product portfolio, availability, or
+            institutional healthcare supply requirements? Reach us directly by
+            phone, email, WhatsApp, Viber, or Facebook.
           </p>
         </div>
 
@@ -228,7 +228,8 @@ export function ContactSection({
                 {COMPANY_INFO.hours}
               </p>
               <p className="mt-1 text-sm text-[#475569]">
-                Medical supply for hospitals and healthcare institutions.
+                Institutional healthcare supplies for hospitals, clinics, and
+                healthcare institutions.
               </p>
             </div>
 
@@ -240,7 +241,7 @@ export function ContactSection({
               <div className="flex flex-wrap gap-2.5">
                 <a
                   href={buildWhatsAppUrl(
-                    'Hello Voyager Pharmaceuticals, I would like to inquire about institutional medicine supply.'
+                    'Hello Voyager Pharmaceuticals, I would like to inquire about institutional healthcare supplies.'
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -501,7 +502,7 @@ export function ContactSection({
                           setErrors((prev) => ({ ...prev, message: undefined }));
                         }
                       }}
-                      placeholder="How can we help with your medicine supply requirements?"
+                      placeholder="How can we help with your institutional healthcare supply requirements?"
                       aria-invalid={Boolean(errors.message)}
                       className={`w-full px-4 py-2.5 text-[15px] text-[#0B1528] placeholder:text-[#8A98AC] bg-[#F8FAFF] border rounded-lg transition-colors focus:outline-none focus:ring-2 focus:ring-[#0022B0] focus:border-[#0022B0] focus:bg-white resize-y ${
                         errors.message ? 'border-[#B91C1C]' : 'border-[#CBD5E1]'
