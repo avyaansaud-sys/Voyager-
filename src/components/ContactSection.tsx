@@ -112,7 +112,7 @@ export function ContactSection({
         variant="light"
         className="absolute inset-0 flex items-center justify-center p-6 lg:p-12"
       />
-      <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 py-20 lg:py-24">
+      <div className="relative z-10 max-w-[1720px] mx-auto px-4 sm:px-6 lg:px-10 py-20 lg:py-24">
         <div className="max-w-2xl mb-14">
           <p className="text-[14px] font-bold text-[#0022B0] mb-3">
             Let&apos;s Connect

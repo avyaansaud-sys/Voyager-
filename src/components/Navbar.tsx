@@ -23,7 +23,7 @@ export function Navbar({ onNavigateToContact }: NavbarProps) {
       {/* Subtle brand color ribbon */}
       <div className="h-1 w-full bg-gradient-to-r from-[#0022B0] via-[#0284C7] to-[#0D9488]" />
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-[116px] sm:h-[136px] md:h-[156px] flex items-center justify-between gap-4 lg:gap-6">
+      <div className="max-w-[1720px] mx-auto px-4 sm:px-6 lg:px-10 h-[118px] sm:h-[138px] md:h-[156px] flex items-center justify-between gap-4 lg:gap-8">
         {/* Zone 1: Larger official circular seal & uppercase full company name */}
         <a
           href="#home"
@@ -33,7 +33,7 @@ export function Navbar({ onNavigateToContact }: NavbarProps) {
           <img
             src={BRAND_LOGO_URL}
             alt="Voyager Pharmaceuticals Pvt. Ltd. official seal"
-            className="h-[100px] w-[100px] sm:h-[120px] sm:w-[120px] md:h-[140px] md:w-[140px] rounded-full object-contain shrink-0"
+            className="h-[96px] w-[96px] sm:h-[116px] sm:w-[116px] md:h-[134px] md:w-[134px] rounded-full object-contain shrink-0"
           />
           <span className="font-[var(--font-display)] font-black uppercase tracking-[0.025em] leading-[1.06] text-[#001D99]">
             <span className="block text-[24px] sm:text-[30px] lg:text-[34px] xl:text-[42px] [-webkit-text-stroke:0.8px_#001D99]">

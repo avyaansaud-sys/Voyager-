@@ -74,7 +74,7 @@ export function GallerySection() {
       id="gallery"
       className="bg-gradient-to-b from-white via-[#F4F8FF] to-white scroll-mt-[120px] sm:scroll-mt-[140px] md:scroll-mt-[160px]"
     >
-      <div className="max-w-7xl mx-auto px-6 lg:px-8 py-20 lg:py-24">
+      <div className="max-w-[1720px] mx-auto px-4 sm:px-6 lg:px-10 py-20 lg:py-24">
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-10 border-b border-[#D8E4F4]">
           <div className="max-w-2xl">
             <p className="text-[14px] font-bold text-[#4338CA] mb-3">

@@ -19,7 +19,7 @@ export function InstitutionalSection({ onInquire }: InstitutionalSectionProps) {
         className="absolute inset-0 flex items-center justify-center p-4 lg:p-8"
       />
 
-      <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 py-20 lg:py-24">
+      <div className="relative z-10 max-w-[1720px] mx-auto px-4 sm:px-6 lg:px-10 py-20 lg:py-24">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-stretch">
           <div className="lg:col-span-6 flex flex-col justify-center">
             <div className="mb-6">

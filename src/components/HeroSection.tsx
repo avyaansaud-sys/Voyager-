@@ -57,14 +57,14 @@ export function HeroSection({ onNavigateToContact }: HeroSectionProps) {
           className="absolute inset-0 flex items-center justify-center p-4 lg:p-8"
         />
 
-        <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 pt-12 lg:pt-16 pb-14 lg:pb-20">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
-            <div className="lg:col-span-7 flex flex-col justify-center py-2 lg:py-4">
-              <h1 className="font-[var(--font-display)] text-[clamp(2rem,3.6vw,3.15rem)] font-extrabold leading-[1.1] tracking-[-0.03em] text-white max-w-2xl">
+        <div className="relative z-10 max-w-[1720px] mx-auto px-4 sm:px-6 lg:px-10 pt-8 lg:pt-10 pb-12 lg:pb-14">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 xl:gap-14 items-stretch">
+            <div className="lg:col-span-7 flex flex-col justify-center py-2">
+              <h1 className="font-[var(--font-display)] text-[clamp(2rem,3.4vw,3.15rem)] font-extrabold leading-[1.1] tracking-[-0.03em] text-white max-w-3xl">
                 Your Trusted Partner in Institutional Healthcare Supplies.
               </h1>
 
-              <div className="mt-5 space-y-4 text-[15px] lg:text-[16px] leading-[1.68] text-[#E6F0FF] max-w-[65ch]">
+              <div className="mt-5 space-y-4 text-[15px] lg:text-[16px] leading-[1.68] text-[#E6F0FF] max-w-[78ch]">
                 <p>
                   Established in 2019, Voyager Pharmaceuticals Pvt. Ltd. is a
                   Nepal-based institutional healthcare supply company specializing
@@ -130,13 +130,13 @@ export function HeroSection({ onNavigateToContact }: HeroSectionProps) {
             </div>
 
             <div className="lg:col-span-5">
-              <div className="relative h-[420px] sm:h-[520px] lg:h-full lg:min-h-[540px] w-full overflow-hidden rounded-2xl bg-[#0B2266] ring-4 ring-white/25 shadow-[0_24px_60px_rgba(7,22,77,0.45)]">
+              <div className="relative h-[420px] sm:h-[520px] lg:h-full lg:min-h-[500px] lg:max-h-[680px] w-full overflow-hidden rounded-2xl bg-[#0B2266] ring-4 ring-white/25 shadow-[0_24px_60px_rgba(7,22,77,0.45)]">
                 <SafeImage
                   src={IMAGES.heroClinical}
                   alt="Voyager Pharmaceuticals Pvt. Ltd. building exterior featuring the official blue signboard reading Kathmandu, Nepal, Since 2019"
                   loading="eager"
                   fallbackTitle="Voyager Pharmaceuticals Pvt. Ltd."
-                  className="w-full h-full object-cover object-[center_82%]"
+                  className="w-full h-full object-cover object-bottom"
                 />
               </div>
             </div>
@@ -145,7 +145,7 @@ export function HeroSection({ onNavigateToContact }: HeroSectionProps) {
       </div>
 
       {/* Colorful 4-column commitment strip below banner */}
-      <div className="max-w-7xl mx-auto px-6 lg:px-8 py-10 lg:py-12">
+      <div className="max-w-[1720px] mx-auto px-4 sm:px-6 lg:px-10 py-10 lg:py-12">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
           {COMMITMENT_PILLARS.map((pillar, idx) => {
             const theme = PILLAR_THEMES[idx % PILLAR_THEMES.length];
