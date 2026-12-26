@@ -48,13 +48,13 @@ export function Navbar({ onNavigateToContact }: NavbarProps) {
         {/* Zone 2: Primary navigation links */}
         <nav
           aria-label="Primary navigation"
-          className="hidden lg:flex items-center gap-4 xl:gap-5"
+          className="hidden lg:flex items-center gap-4 xl:gap-7 2xl:gap-9"
         >
           {NAV_ITEMS.map((item) => (
             <a
               key={item.href}
               href={item.href}
-              className="text-[14px] xl:text-[16px] font-semibold text-[#1E293B] hover:text-[#0022B0] transition-colors whitespace-nowrap shrink-0 relative py-1 after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-[2px] after:w-0 after:bg-gradient-to-r after:from-[#0022B0] after:to-[#0284C7] hover:after:w-full after:transition-all after:duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0022B0] rounded-sm"
+              className="text-[15px] xl:text-[19px] 2xl:text-[21px] font-bold text-[#1E293B] hover:text-[#0022B0] transition-colors whitespace-nowrap shrink-0 relative py-1 after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-[2.5px] after:w-0 after:bg-gradient-to-r after:from-[#0022B0] after:to-[#0284C7] hover:after:w-full after:transition-all after:duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0022B0] rounded-sm"
             >
               {item.label}
             </a>
@@ -66,7 +66,7 @@ export function Navbar({ onNavigateToContact }: NavbarProps) {
           <button
             type="button"
             onClick={handleCtaClick}
-            className="hidden sm:inline-flex items-center justify-center px-4 xl:px-5 py-2.5 text-sm font-semibold text-white bg-gradient-to-r from-[#0022B0] to-[#0277BD] hover:from-[#00198A] hover:to-[#01609C] transition-all rounded-lg whitespace-nowrap shrink-0 shadow-[0_4px_14px_rgba(0,34,176,0.22)] cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0022B0] focus-visible:ring-offset-2"
+            className="hidden sm:inline-flex items-center justify-center px-4 xl:px-6 2xl:px-7 py-2.5 xl:py-3.5 text-[14px] xl:text-[17px] 2xl:text-[19px] font-bold text-white bg-gradient-to-r from-[#0022B0] to-[#0277BD] hover:from-[#00198A] hover:to-[#01609C] transition-all rounded-lg whitespace-nowrap shrink-0 shadow-[0_4px_14px_rgba(0,34,176,0.22)] cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0022B0] focus-visible:ring-offset-2"
           >
             Get in Touch
           </button>
@@ -96,7 +96,7 @@ export function Navbar({ onNavigateToContact }: NavbarProps) {
                 key={item.href}
                 href={item.href}
                 onClick={handleLinkClick}
-                className="py-3 text-[17px] font-semibold text-[#0B1528] hover:text-[#0022B0] transition-colors"
+                className="py-3.5 text-[19px] font-bold text-[#0B1528] hover:text-[#0022B0] transition-colors"
               >
                 {item.label}
               </a>
@@ -105,7 +105,7 @@ export function Navbar({ onNavigateToContact }: NavbarProps) {
           <button
             type="button"
             onClick={handleCtaClick}
-            className="mt-4 w-full py-3 px-4 text-sm font-semibold text-white bg-gradient-to-r from-[#0022B0] to-[#0277BD] hover:from-[#00198A] hover:to-[#01609C] rounded-lg transition-colors cursor-pointer"
+            className="mt-4 w-full py-3.5 px-5 text-[17px] font-bold text-white bg-gradient-to-r from-[#0022B0] to-[#0277BD] hover:from-[#00198A] hover:to-[#01609C] rounded-lg transition-colors cursor-pointer"
           >
             Get in Touch
           </button>
