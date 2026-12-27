@@ -133,10 +133,10 @@ export function HeroSection({ onNavigateToContact }: HeroSectionProps) {
               <div className="relative h-[420px] sm:h-[520px] lg:h-full lg:min-h-[500px] lg:max-h-[680px] w-full overflow-hidden rounded-2xl bg-[#0B2266] ring-4 ring-white/25 shadow-[0_24px_60px_rgba(7,22,77,0.45)]">
                 <SafeImage
                   src={IMAGES.heroClinical}
-                  alt="Voyager Pharmaceuticals Pvt. Ltd. building exterior featuring the official blue signboard reading Kathmandu, Nepal, Since 2019"
+                  alt="Voyager Pharmaceuticals Pvt. Ltd. building exterior featuring the updated official signboard showing Since 2019, +977 9765009991, and Chhetrapati, Kathmandu"
                   loading="eager"
                   fallbackTitle="Voyager Pharmaceuticals Pvt. Ltd."
-                  className="w-full h-full object-cover object-bottom"
+                  className="w-full h-full object-cover object-[center_72%]"
                 />
               </div>
             </div>

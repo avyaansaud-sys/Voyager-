@@ -1,7 +1,7 @@
 export const BRAND_LOGO_URL = '/assets/aistudio/voyager_seal_clean.png';
 
 export const IMAGES = {
-  heroClinical: '/assets/aistudio/Voyager_Pharmaceuticals_Building_Sign_b19a1baa.png',
+  heroClinical: '/assets/aistudio/Designer__4__9efdb8c4.png',
   gallerySupplyShelves: '/assets/aistudio/Organized_Pharmacy_Supply_Shelves_2993429c.png',
   aboutVials: '/assets/aistudio/Designer__7__08c5e09d.png',
   institutionalSupply: '/assets/aistudio/Designer__2__9918e568.png',
