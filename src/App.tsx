@@ -14,6 +14,7 @@ import { GallerySection } from './components/GallerySection';
 import { NetworkSection } from './components/NetworkSection';
 import { ContactSection } from './components/ContactSection';
 import { Footer } from './components/Footer';
+import { WelcomePopup } from './components/WelcomePopup';
 
 export default function App() {
   const [selectedTopic, setSelectedTopic] = useState('General Institutional Inquiry');
@@ -57,6 +58,7 @@ export default function App() {
         />
       </main>
       <Footer />
+      <WelcomePopup />
     </div>
   );
 }
