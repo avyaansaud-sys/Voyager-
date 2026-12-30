@@ -9,8 +9,7 @@ export const IMAGES = {
   galleryAmpoules: '/assets/aistudio/WhatsApp_Image_2026-12-26_at_4.50.36_PM__3__4661dce5.jpeg',
   galleryAnesthesiaIv: '/assets/aistudio/Designer__3__c5a1ec07.png',
   gallerySpecialtyShelves: '/assets/aistudio/Organized_Pharmacy_Medication_Shelves_2ddd29f3.png',
-  galleryMeropenemShelf: '/assets/aistudio/pharmacy_shelf_2_enhanced_2632f6ad.jpg',
-  galleryOrnidazoleLiquid: '/assets/aistudio/pharmacy_shelf_enhanced_0ff857a5.jpg',
+  galleryHigherAntibiotics: '/assets/aistudio/pharmacy_shelf_2_enhanced_2632f6ad.jpg',
   galleryWarehouseDispatch: '/assets/aistudio/WhatsApp_Image_2026-12-26_at_4.50.34_PM_4df65c77.jpeg',
 } as const;
 
@@ -337,18 +336,10 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     caption: 'Multi-tier storage dedicated to gynecological care, LMW Heparin injections, and gastric therapy.',
   },
   {
-    id: 'ornidazole-oral-liquids',
-    src: IMAGES.galleryOrnidazoleLiquid,
-    alt: 'Shelves stocked with Ornidazole Infusion 500mg IV boxes and amber bottles of oral liquid preparations',
-    title: 'Ornidazole IV Infusions & Liquids',
-    caption: 'Dedicated shelving for Ornidazole IV infusions and oral liquid formulations ready for dispatch.',
-    objectPosition: 'object-center',
-  },
-  {
-    id: 'meropenem-zolin-shelf',
-    src: IMAGES.galleryMeropenemShelf,
-    alt: 'Pharmacy shelves stocked with Meropenem Injection Ronem, Zolin, Dextrose 50%, Frusemide, and Enoxaparin Sodium',
-    title: 'Meropenem, Zolin & Specialty Shelf',
+    id: 'higher-antibiotics-shelf',
+    src: IMAGES.galleryHigherAntibiotics,
+    alt: 'Pharmacy shelves stocked with higher antibiotics, emergency injections, dextrose solutions, and Enoxaparin Sodium',
+    title: 'Higher Antibiotics & Specialty Shelf',
     caption: 'In-stock higher antibiotics, emergency injections, dextrose solutions, and hospital formulations.',
   },
   {

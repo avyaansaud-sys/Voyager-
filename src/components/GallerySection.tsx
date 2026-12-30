@@ -90,17 +90,17 @@ export function GallerySection() {
           </p>
         </div>
 
-        {/* Balanced 4-row gallery (2 + 3 + 3 + 2 = 10) with unobstructed photo frames */}
+        {/* Balanced 4-row gallery (2 + 3 + 2 + 2 = 9) with unobstructed photo frames */}
         <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-5">
           {GALLERY_ITEMS.map((item, idx) => {
-            const isWideRow = idx === 0 || idx === 1 || idx === 8 || idx === 9;
-            const isPortraitRow = idx >= 5 && idx <= 7;
-            const colSpanClass = isWideRow ? 'lg:col-span-3' : 'lg:col-span-2';
-            const heightClass = isWideRow
-              ? 'h-[260px] sm:h-[310px]'
-              : isPortraitRow
-                ? 'h-[300px] sm:h-[330px]'
-                : 'h-[240px] sm:h-[255px]';
+            const isTripleRow = idx >= 2 && idx <= 4;
+            const isPortraitRow = idx === 5 || idx === 6;
+            const colSpanClass = isTripleRow ? 'lg:col-span-2' : 'lg:col-span-3';
+            const heightClass = isPortraitRow
+              ? 'h-[300px] sm:h-[340px]'
+              : isTripleRow
+                ? 'h-[240px] sm:h-[260px]'
+                : 'h-[270px] sm:h-[310px]';
             const theme = CARD_THEMES[idx % CARD_THEMES.length];
 
             return (
